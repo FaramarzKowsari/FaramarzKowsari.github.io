@@ -71,6 +71,18 @@
 @media(max-width:730px){.gf-book .gf-hero{grid-template-columns:1fr;text-align:left}.gf-book .gf-cover-link{max-width:225px}.gf-book .gf-grid,.gf-book .gf-related{grid-template-columns:1fr}.gf-book .gf-chapter-group summary{flex-wrap:wrap}.gf-book .gf-chapter-count{margin-left:0}.gf-book .gf-chapter-group summary:after{margin-left:auto}.gf-book .gf-section{padding:18px 15px}}
 </style>
 <style>.book-page .source-special-guide{margin:1.4rem 0 2rem;line-height:1.78}.book-page .source-special-guide h2{font-size:clamp(1.42rem,2.2vw,1.96rem);line-height:1.3;margin:1.55rem 0 .7rem}.book-page .source-special-guide .special-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.9rem;margin:1rem 0}.book-page .source-special-guide .special-grid details,.book-page .source-special-guide .special-grid article{border:1px solid rgba(94,128,148,.3);background:rgba(113,144,162,.045);border-radius:12px;padding:1.07rem}.book-page .source-special-guide summary{font-weight:750;cursor:pointer}.book-page .source-special-guide ol{padding-left:1.5rem}.book-page .source-special-guide li{font-size:.92rem;line-height:1.55;margin:.3rem 0}.book-page .source-special-guide h3{font-size:1.07rem;margin:.1rem 0 .5rem}.book-page .source-special-guide .special-faq details{padding:.8rem 0;border-bottom:1px solid rgba(94,128,148,.25)}.book-page .source-special-guide .special-faq summary{font-weight:750}.book-page .source-special-guide .special-buy{border:1px solid rgba(24,119,136,.28);background:rgba(24,119,136,.07);padding:1.1rem 1.3rem;border-radius:12px;margin:1.1rem 0}.book-page .source-special-guide .special-buy a{font-weight:800}@media(max-width:720px){.book-page .source-special-guide .special-grid{grid-template-columns:1fr}}</style><script defer src="/books/analytics.js"></script>
+<style>
+.gf-illustrated .gf-pin-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;align-items:start}
+.gf-illustrated article{min-width:0;border:1px solid var(--gf-line);padding:clamp(.8rem,2vw,1.3rem);border-radius:12px}
+.gf-illustrated article:only-child{grid-column:1/-1}
+.gf-illustrated figure{margin:0}
+.gf-illustrated figure a{display:block}
+.gf-illustrated img{display:block;width:100%;max-width:736px;height:auto;margin:auto}
+.gf-illustrated h4{font-size:1.22rem;line-height:1.3;margin:0 0 .85rem;color:#173858}
+.gf-illustrated figcaption{margin:.7rem 0;font-style:italic;color:#374d62}
+.gf-illustrated article>a{font-weight:650;text-decoration:underline}
+@media(max-width:780px){.gf-illustrated .gf-pin-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
 <main class="book-page premium-book-page theme-trading gf-book" id="top">
@@ -90,7 +102,7 @@
   </div>
 </header>
 <nav class="gf-nav" aria-label="Sections of this book page">
-<a href="#overview">About the Book</a><a href="#difference">What Makes It Different</a><a href="#learning">What You Will Learn</a><a href="#contents">All 50 Chapters</a><a href="#playbooks">GC/MGC Playbooks</a><a href="#replay">Market Replay</a><a href="#contracts">GC vs MGC</a><a href="#faq">FAQ</a><a href="#author">Author</a>
+<a href="#overview">About the Book</a><a href="#visual-guide">Illustrated Guide</a><a href="#difference">What Makes It Different</a><a href="#learning">What You Will Learn</a><a href="#contents">All 50 Chapters</a><a href="#playbooks">GC/MGC Playbooks</a><a href="#replay">Market Replay</a><a href="#contracts">GC vs MGC</a><a href="#faq">FAQ</a><a href="#author">Author</a>
 </nav>
 <section class="gf-section" id="overview">
 <h2>About the Book: What Happens Beyond a Gold Candlestick?</h2>
@@ -99,6 +111,32 @@
 <p>The progression is deliberate. First, the reader learns what the data actually represent: trades versus quotes, Market by Price (MBP) versus Market by Order (MBO), aggressor-side classification and the limits of anonymous order-level information. Then come the harder questions: when does displayed depth survive a test, what counts as absorption rather than coincidence, why does a sweep sometimes fail, and how should a trader react when delta, footprint, price, VWAP and auction structure disagree?</p>
 <p>From there, the book moves into the distinctive timing and contract mechanics of gold: Asian, London and New York sessions; US macroeconomic releases; contract rolls; the distinction between futures and spot gold; and shifting liquidity conditions. It closes the loop with order types, queue priority, adverse selection, MGC execution, realistic slippage accounting, historical market replay, five conditional trading playbooks and an auditable 30-session practice plan.</p>
 <div class="gf-callout"><strong>The operating principle:</strong> Observe the evidence available at the decision time. Separate observation from inference. Test more than one explanation. Choose an executable order—or make a documented decision not to trade.</div>
+</section>
+<section class="gf-section gf-illustrated" id="visual-guide" aria-labelledby="gf-visual-title">
+<h2 id="gf-visual-title">Gold futures under the magnifying glass</h2>
+<h3>Reading the auction</h3><div class="gf-pin-grid">
+<article id="gold-study-1"><h4>What disappeared inside the gold candle?</h4>
+<figure><a href="https://play.google.com/store/books/details?id=A28pEgAAQBAJ"><img src="https://i.pinimg.com/736x/aa/03/1d/aa031d27ca23123026f3d0e4dd3a2387.jpg" width="736" height="414" loading="lazy" decoding="async" fetchpriority="low" alt="A magnifying glass frames a gold candlestick beside handwritten tables of resting quotes and completed trades. Gold Futures: Beyond Price Action by Faramarz Kowsari."></a>
+<figcaption>A quote can vanish without a trade. The candle keeps no record of the difference.</figcaption></figure>
+<p>Start with the offer at 2720.5 in the left-hand table. It shows 310 contracts available at that instant. The trade record on the right shows 120 contracts changing hands at that price. Subtracting the two gives 190, but it does not tell you that 190 contracts stayed in the book. Between observations, traders could add orders, cancel them or execute against them. To reconstruct the auction, put quote updates and trades in time order. The candle alone cannot tell you which event came first.</p><a href="https://play.google.com/store/books/details?id=A28pEgAAQBAJ">Explore the chapters on trades, quotes and data quality</a></article>
+<article id="gold-study-3"><h4>Buyers keep paying the offer. Why is gold still here?</h4>
+<figure><a href="https://play.google.com/store/books/details?id=A28pEgAAQBAJ"><img src="https://i.pinimg.com/736x/71/e4/d9/71e4d996bfb5e7135c0d82f4028793b5.jpg" width="736" height="414" loading="lazy" decoding="async" fetchpriority="low" alt="Three comic panels show aggressive buy orders reaching an offer, displayed offers replenishing, and a researcher watching the next price test. Gold Futures: Beyond Price Action by Faramarz Kowsari."></a>
+<figcaption>Follow the offer stack through the three panels. The most revealing moment comes when buyers test the level again.</figcaption></figure>
+<p>The green arrows show buyers willing to trade immediately. The next panel shows sell liquidity appearing again at the same level. Together these observations make absorption a plausible reading. They still leave an open question: can buyers eventually exhaust that supply? Watch whether subsequent trades hold above the level or fall back below it. That next test helps distinguish a seller temporarily slowing an advance from a level where the auction actually turns.</p><a href="https://play.google.com/store/books/details?id=A28pEgAAQBAJ">Follow the absorption-reversal playbook on Google Books</a></article></div>
+<h3>Choosing the contract</h3><div class="gf-pin-grid">
+<article id="gold-study-2"><h4>One tick in gold. Two different dollar amounts.</h4>
+<figure><a href="https://play.google.com/store/books/details?id=A28pEgAAQBAJ"><img src="https://i.pinimg.com/736x/0b/a4/ba/0ba4badac7edaf8b58930aaf416a309d.jpg" width="736" height="414" loading="lazy" decoding="async" fetchpriority="low" alt="Gold bars illustrate the 100-ounce GC and 10-ounce MGC contracts above two separate order-book diagrams. Gold Futures: Beyond Price Action by Faramarz Kowsari."></a>
+<figcaption>The two gold bars share a price increment. The dollar value of that increment changes tenfold between GC and MGC.</figcaption></figure>
+<p>A $0.10 move per troy ounce is one tick in either contract. Multiply it by 100 ounces for GC and it is $10 per contract. Multiply it by 10 ounces for MGC and it is $1. The empty bid and ask columns at the bottom of the drawing pose a second question: what prices and quantities are actually available in each book? If you study a move on GC and plan to execute on MGC, inspect the MGC spread and depth at that moment. Converting the tick value answers only the sizing question.</p><a href="https://play.google.com/store/books/details?id=A28pEgAAQBAJ">Read how the book connects GC analysis to MGC execution</a></article></div>
+<h3>Testing the execution</h3><div class="gf-pin-grid">
+<article id="gold-study-4"><h4>Gold touched your limit. Who was ahead of you?</h4>
+<figure><a href="https://play.google.com/store/books/details?id=A28pEgAAQBAJ"><img src="https://i.pinimg.com/736x/d8/8a/fe/d88afe982cde91a3ae1cb6884d6755e1.jpg" width="736" height="1104" loading="lazy" decoding="async" fetchpriority="low" alt="A yellow limit-order ticket sits among resting orders at one price, beside tickets representing completed executions. Gold Futures: Beyond Price Action by Faramarz Kowsari."></a>
+<figcaption>The yellow ticket marks your place in line. A print at your price tells you that someone traded there.</figcaption></figure>
+<p>Suppose a replay shows 30 contracts trading at your bid while your order is still behind 50 contracts. If the orders ahead retain priority and none cancel, that volume will not reach yours. Cancellations ahead of you could change the outcome. Cancellations behind you could leave your place exactly as it was. When the feed gives only aggregate size, the distinction may be impossible to reconstruct. Mark that fill as uncertain in the journal and test how much your result depends on counting it.</p><a href="https://play.google.com/store/books/details?id=A28pEgAAQBAJ">Examine queue priority and realistic fills in the book</a></article>
+<article id="gold-study-5"><h4>Pause the replay one tick before the decision</h4>
+<figure><a href="https://play.google.com/store/books/details?id=A28pEgAAQBAJ"><img src="https://i.pinimg.com/736x/74/e0/5c/74e05c19503865ed36296ae93f52b6d7.jpg" width="736" height="1104" loading="lazy" decoding="async" fetchpriority="low" alt="Three notebook film frames show a paused GC chart, a handwritten decision card and a replay with a fill slip. Gold Futures: Beyond Price Action by Faramarz Kowsari."></a>
+<figcaption>The middle frame is the one to save: a decision card written while the next candles are still hidden.</figcaption></figure>
+<p>At the pause, write the order you would submit, its size and the price behavior that would make you walk away. A decision to pass belongs on the card too. After revealing the next events, grade two things separately: did the market behave as you expected, and could the proposed order have filled under the spread and queue conditions you recorded? Getting the direction right can coexist with missing the fill. Keeping both answers lets you see which skill needs practice across the next 30 sessions.</p><a href="https://play.google.com/store/books/details?id=A28pEgAAQBAJ">Open the 30-session gold futures replay program on Google Books</a></article></div>
 </section>
 <section class="gf-section" id="difference">
 <h2>Why This Is Not Another Generic Price-Action Book</h2>
