@@ -163,6 +163,23 @@
     <div class="ml-video-actions"><a href="https://www.youtube.com/watch?v=eX4ZbGZ_rXw" target="_blank" rel="noopener noreferrer">Open the cinematic video on YouTube</a><a href="https://play.google.com/store/books/details?id=jQYoEgAAQBAJ" target="_blank" rel="noopener noreferrer">Get the complete book</a><a href="https://play.google.com/books/reader?id=jQYoEgAAQBAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Read the free preview</a></div>
   </div>
 </section>
+<section class="section" id="accuracy-exercise" aria-labelledby="accuracy-question">
+  <h2 id="accuracy-question">Quick exercise: how much fraud did the model catch?</h2>
+  <p>A bank tests a model on 100 transactions. Exactly one is fraudulent. The model clears all 100 and earns 99% accuracy. What percentage of the actual fraud did it catch?</p>
+  <p>Choose an answer to see the reasoning.</p>
+  <details name="fraud-recall-answer">
+    <summary>99%</summary>
+    <p>That is the accuracy across all transactions. The model correctly cleared 99 legitimate payments. For fraud recall, count only the fraudulent transactions. How many of those did it flag?</p>
+  </details>
+  <details name="fraud-recall-answer">
+    <summary>0%</summary>
+    <p>Correct. The model flagged zero of the one fraudulent transaction, so its fraud recall was 0%. Its 99 correct decisions all came from clearing legitimate payments.</p>
+  </details>
+  <details name="fraud-recall-answer">
+    <summary>1%</summary>
+    <p>One in 100 transactions was fraudulent, so 1% describes how common fraud was in this sample. To find recall, ask what fraction of the actual fraud the model caught.</p>
+  </details>
+</section>
 <section class="section ml-illustration-section" id="ml-visual-overview" aria-labelledby="ml-visual-overview-title">
   <figure class="ml-media-card ml-media-card--sky">
     <div class="ml-media-topline"><span class="ml-media-kicker">Illustrated learning guide</span></div>
