@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T16:26:14.240283+00:00",
-  "count": 68,
+  "generated_at": "2026-12-03T16:15:34.876206+00:00",
+  "count": 69,
   "categories": {
     "Start Here & Core Technical Analysis": 9,
     "Smart Money, Liquidity & Market Structure": 17,
     "Order Flow, Volume & Market Microstructure": 8,
     "Futures & Index Trading": 4,
-    "Options & Volatility": 7,
+    "Options & Volatility": 8,
     "Scalping & Day Trading": 6,
     "Swing, Trend & Indicator Trading": 8,
     "Gold, Silver, Forex & Crypto": 3,
@@ -1048,6 +1048,22 @@
         "Session review"
       ],
       "search_blob": "0DTE Options: Trading the Same-Day Market A Practical Guide to Same-Day Options, Greeks, Market Structure, Execution, Risk Control, and High-Speed Decision-Making Trading 0DTE Options: Trading the Same-Day Market explains how same-day expiration compresses option mechanics, market movement, execution risk and behavioral pressure into a very short decision horizon. The first part builds the language of 0DTE and the Greeks; the middle converts those mechanics into structures and market contexts; the final part integrates execution, risk, evidence and trader behavior rather than treating them as separate subjects. 0DTE options Same-day expiration Option Greeks Market structure Options execution Risk control Trade structures Expiration mechanics Decision-making Session review A Practical Guide to Same-Day Options and High-Speed Decision-Making",
+      "category": "Options & Volatility"
+    },
+    {
+      "title": "Delta Hedging & Dealer Flow Trading",
+      "subtitle": "",
+      "genre": "",
+      "language": "en",
+      "google_id": "zZQ3EgAAQBAJ",
+      "google_url": "https://play.google.com/store/books/details?id=zZQ3EgAAQBAJ",
+      "preview_url": "https://play.google.com/books/reader?id=zZQ3EgAAQBAJ&hl=en",
+      "cover": "https://books.google.com/books/content?id=zZQ3EgAAQBAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "medium_url": "",
+      "source_page": "https://faramarzkowsari.github.io/books/delta-hedging-and-dealer-flow-trading/",
+      "description": "Explore Faramarz Kowsari’s 40-chapter guide to options delta, dynamic hedging and dealer inventory. Test a hedge calculation and follow the evidence from exposure to execution.",
+      "tags": [],
+      "search_blob": "Delta Hedging & Dealer Flow Trading   Explore Faramarz Kowsari’s 40-chapter guide to options delta, dynamic hedging and dealer inventory. Test a hedge calculation and follow the evidence from exposure to execution. ",
       "category": "Options & Volatility"
     },
     {
