@@ -47,8 +47,6 @@ def main():
         if path.relative_to(ROOT / "books").parts[0] in {"author", "topics"}:
             continue
         text = path.read_text(encoding="utf-8")
-        if not re.search(r'<(?:main|section)\b[^>]*\bclass=["\x27][^"\x27]*\bbook-(?:page|top)\b', text, re.I):
-            continue
         checked += 1
         original = text
         for cls, marker in RULES.items():
