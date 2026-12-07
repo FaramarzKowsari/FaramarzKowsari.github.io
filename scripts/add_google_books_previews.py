@@ -132,11 +132,11 @@ def page_language(text):
 
 
 def remove_existing_block(text):
+    # Remove managed blocks and legacy unmarked copies before inserting one CTA.
+    text = re.sub(re.escape(START) + r'.*?' + re.escape(END), "", text, flags=re.S)
     return re.sub(
-        re.escape(START) + r'.*?' + re.escape(END) + r'\s*',
-        "",
-        text,
-        flags=re.S,
+        r'<section\b[^>]*\bclass=["\x27][^"\x27]*\bgoogle-books-preview\b[^"\x27]*["\x27][^>]*>.*?</section\s*>',
+        "", text, flags=re.S | re.I,
     )
 
 
