@@ -1,0 +1,43 @@
+name: Deduplicate book navigation cards
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/deduplicate_book_cards.py'
+      - '.github/workflows/deduplicate-book-cards.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: deduplicate-book-cards
+  cancel-in-progress: false
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Audit and repair existing book HTML
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 scripts/deduplicate_book_cards.py
+            git add -- books
+            if git diff --cached --quiet; then
+              echo "No duplicate cards to commit."
+              exit 0
+            fi
+            git commit -m "Remove duplicate navigation and preview cards from book pages"
+            if git push origin HEAD:main; then
+              python3 scripts/deduplicate_book_cards.py
+              git diff --exit-code -- books
+              exit 0
+            fi
+          done
+          exit 1
