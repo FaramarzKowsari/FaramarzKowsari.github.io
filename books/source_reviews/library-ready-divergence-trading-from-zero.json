@@ -1,0 +1,305 @@
+{
+  "p_hAEgAAQBAJ": {
+    "preserve_page": true,
+    "subtitle": "Mastering Momentum, Volume, Order Flow, SMT, Liquidity, and Multi-Timeframe Divergence Strategies",
+    "language": "English",
+    "language_code": "en",
+    "category": "Trading",
+    "summary": "A chart can form a new high while its momentum indicator falls. That disagreement is real; the reversal it seems to promise is not yet a fact. Divergence Trading From Zero begins with this distinction and develops a practical research method for determining when price, momentum, volume or another market fails to confirm a comparable extreme. Its 45 chapters span 286 pages, progressing from regular, hidden and equal-extreme geometry to structural context, order flow, cross-market evidence, multi-timeframe execution, automation and disciplined testing.\n\nThe first chapters teach swing selection and the difference between where a pivot appears on a completed chart and when it becomes knowable. Regular divergence studies potential reversals; hidden divergence needs independently established trend context before it becomes a continuation hypothesis. Oscillator chapters work through RSI, MACD, Stochastic, Williams %R, CCI, ROC, Momentum and PPO, examining normalization, lag, sensitivity, redundant votes and parameter choice rather than presenting every oscillator as an independent source of confirmation.\n\nThe volume and market-structure sections connect OBV, Accumulation/Distribution, MFI, delta, cumulative volume delta, footprint charts, VWAP and volume profiles with price location. A cumulative series needs a stable reset or anchor; signed volume depends on the classification method; footprint readings depend on available trade data. The discussion of liquidity sweeps, failed breakouts, order blocks, fair value gaps, trendlines and volatility regimes asks what is observable and how a candidate can fail. These distinctions matter because two convincing-looking indicators may encode the same price information, and a reclaimed level alone cannot establish who traded there or why.\n\nCross-market chapters extend the method to SMT divergence, gold versus dollar and rates, equity breadth, open interest, funding, futures basis, options and implied volatility. The comparison must use aligned observations, compatible sessions, tradable instruments and data known at the time. Higher-timeframe context must likewise come from completed bars; it cannot silently use a weekly close not yet formed. Scalping, swing and position-trading chapters connect the candidate to triggers, order types, costs, invalidation, portfolio risk and no-trade branches.\n\nThirty strategy field cards (S01–S30) organize the material into classical reversals, trend continuation, volume/order flow, SMC/intermarket confluence and timeframe/regime systems. These are test candidates, not a ranked list of proven systems. Every candidate identifies a scope and inputs, a later trigger, rejection or cancellation conditions, a meaningful comparator and a failure case. Readers can therefore distinguish the added value of a divergence filter from that of a price trigger or market regime alone.\n\nThe coding and research chapters formalize the discovery event, provide Python and illustrative Pine Script v6 implementations, address repeat observations and missing data, and explain leakage-resistant tests, held-out periods, cost modeling and robustness. The Python reference is deliberately limited; the Pine example requires compilation and verification in TradingView before any operational use. Synthetic market cases and detector fixtures support learning, not a claim of trading profitability. The laboratories then examine gold, silver, Forex, crypto, equities and index futures, including failed divergences and decisions that correctly result in no trade. Pattern and indicator references, strategy field cards, a risk journal, backtest protocol, code companion and a thirty-day paper-study workbook support independent study.",
+    "seo_description": "Divergence Trading From Zero by Faramarz Kowsari: 45 chapters, 30 strategy models, RSI, MACD, CVD, SMT, liquidity, Pine Script, Python and causal backtesting.",
+    "key_topics": [
+      "Regular and hidden bullish/bearish divergence",
+      "Swing confirmation and pivot geometry",
+      "Equal-extreme and sequential divergence",
+      "RSI divergence",
+      "MACD histogram and signal-line divergence",
+      "Stochastic, Williams %R and CCI",
+      "ROC, Momentum and PPO",
+      "Indicator parameters and robustness",
+      "OBV and Accumulation/Distribution",
+      "Money Flow Index (MFI)",
+      "Volume delta and cumulative volume delta (CVD)",
+      "Footprint charts, absorption and exhaustion",
+      "VWAP and Volume Profile",
+      "Market structure, CHoCH and liquidity sweeps",
+      "Order blocks and fair value gaps (FVG)",
+      "Support, resistance and trendline context",
+      "ATR and volatility regime filters",
+      "SMT divergence and correlated markets",
+      "Gold, dollar and rates",
+      "Equity breadth and indices",
+      "Open interest, funding and futures basis",
+      "Options and volatility non-confirmation",
+      "Multi-timeframe alignment",
+      "Scalping and swing trading research",
+      "Trigger, fill and invalidation timing",
+      "Position sizing and portfolio risk",
+      "30 strategy field cards",
+      "Non-repainting Pine Script v6",
+      "Python divergence detector and scanning",
+      "Backtesting without look-ahead bias",
+      "Research baselines, ablation and robustness",
+      "AI-assisted research verification",
+      "Gold, silver, Forex, crypto, equity and index futures laboratories",
+      "Trading journal and thirty-day workbook"
+    ],
+    "learning": [
+      "Distinguish the four principal regular/hidden divergence geometries and equal-extreme patterns, and determine why an observation is not an executable order.",
+      "Define strict swing highs/lows, left and right pivot windows, comparable pairs, timestamp alignment, spacing and tolerances before looking at outcomes.",
+      "Understand RSI, MACD, Stochastic, Williams %R, CCI, ROC, Momentum and PPO through the measurements and transformations behind their values.",
+      "Assess volume, OBV, MFI, CVD, footprint and auction evidence with explicit data, reset and classification conventions.",
+      "Connect a divergence observation to market structure, a liquidity sweep, order blocks, FVGs, support/resistance, trendlines and regime conditions without inventing hidden market intentions.",
+      "Use SMT and intermarket comparisons only with aligned, fresh, compatible observations; distinguish price, breadth, OI, funding, basis and volatility signals.",
+      "Separate higher-timeframe context, setup timeframe, pivot discovery, local trigger, available entry and executable fill.",
+      "Explore thirty clearly scoped research candidates and specify invalidation, expiry, benchmark and adverse cases for each.",
+      "Design position-sizing and execution assumptions that include spreads, fees, contract multipliers, gaps and correlated risk.",
+      "Develop causal pivot detection and use illustrative Pine Script v6 and Python reference code to study non-repainting observations.",
+      "Audit research for look-ahead bias, mismatched data, overfitting, parameter sensitivity, execution friction and repeated signals; compare with a baseline on the same dates.",
+      "Keep a repeatable chart-replay journal, conduct paper-based market laboratories and complete a thirty-day workbook without equating practice with verified profitability."
+    ],
+    "target_audience": "For beginners learning technical analysis, intermediate price-action and SMC traders, intraday and swing-trading students, order-flow practitioners, TradingView/Pine Script learners and Python-oriented systematic researchers. The book begins with observable geometry and develops the more technical data and coding sections progressively; familiarity with OHLC, market orders and basic arithmetic helps. It is intended for study, replay and research, not individualized recommendations.",
+    "related_ids": [
+      "StMLEgAAQBAJ",
+      "1OsMEgAAQBAJ",
+      "HRMXEgAAQBAJ",
+      "5ewMEgAAQBAJ",
+      "gDkLEgAAQBAJ",
+      "LNMLEgAAQBAJ",
+      "DlAWEgAAQBAJ",
+      "SycOEgAAQBAJ"
+    ],
+    "source_reviewed": true,
+    "source_review_status": "complete",
+    "source_scope": "Reviewed the 286-page author manuscript's table of contents, preface, selected chapters, strategy field cards and appendices for this public description.",
+    "page_count": 286,
+    "chapter_count": 45,
+    "chapters": [
+      {
+        "number": 1,
+        "title": "What Divergence Really Measures",
+        "page": 17
+      },
+      {
+        "number": 2,
+        "title": "Swing Points and Comparable Extremes",
+        "page": 22
+      },
+      {
+        "number": 3,
+        "title": "Regular Bullish and Bearish Divergence",
+        "page": 26
+      },
+      {
+        "number": 4,
+        "title": "Hidden Bullish and Bearish Divergence",
+        "page": 30
+      },
+      {
+        "number": 5,
+        "title": "Exaggerated, Double and Sequential Divergence",
+        "page": 35
+      },
+      {
+        "number": 6,
+        "title": "RSI: Relative Strength and Momentum",
+        "page": 39
+      },
+      {
+        "number": 7,
+        "title": "MACD: Lines, Histogram and Lag",
+        "page": 44
+      },
+      {
+        "number": 8,
+        "title": "Stochastic, Williams %R and CCI",
+        "page": 49
+      },
+      {
+        "number": 9,
+        "title": "ROC, Momentum and PPO",
+        "page": 54
+      },
+      {
+        "number": 10,
+        "title": "Indicator Parameters and Robustness",
+        "page": 59
+      },
+      {
+        "number": 11,
+        "title": "Volume, OBV and Accumulation/Distribution",
+        "page": 64
+      },
+      {
+        "number": 12,
+        "title": "MFI and Volume-Weighted Momentum",
+        "page": 69
+      },
+      {
+        "number": 13,
+        "title": "Volume Delta and CVD Divergence",
+        "page": 74
+      },
+      {
+        "number": 14,
+        "title": "Footprint Divergence, Absorption and Exhaustion",
+        "page": 78
+      },
+      {
+        "number": 15,
+        "title": "VWAP, Volume Profile and Auction Non-Confirmation",
+        "page": 83
+      },
+      {
+        "number": 16,
+        "title": "Market Structure and Divergence Confirmation",
+        "page": 87
+      },
+      {
+        "number": 17,
+        "title": "Liquidity Sweeps and Failed Breakouts",
+        "page": 92
+      },
+      {
+        "number": 18,
+        "title": "Order Blocks and Fair Value Gaps",
+        "page": 97
+      },
+      {
+        "number": 19,
+        "title": "Support, Resistance and Trendline Context",
+        "page": 101
+      },
+      {
+        "number": 20,
+        "title": "Regime, Volatility and Evidence Scoring",
+        "page": 106
+      },
+      {
+        "number": 21,
+        "title": "SMT Divergence Between Correlated Markets",
+        "page": 111
+      },
+      {
+        "number": 22,
+        "title": "Intermarket Divergence: Gold, Dollar and Rates",
+        "page": 116
+      },
+      {
+        "number": 23,
+        "title": "Equity Breadth and Index Non-Confirmation",
+        "page": 121
+      },
+      {
+        "number": 24,
+        "title": "Open Interest, Funding and Futures Basis",
+        "page": 126
+      },
+      {
+        "number": 25,
+        "title": "Options and Volatility Non-Confirmation",
+        "page": 131
+      },
+      {
+        "number": 26,
+        "title": "Multi-Timeframe Divergence Architecture",
+        "page": 136
+      },
+      {
+        "number": 27,
+        "title": "Scalping and Intraday Session Context",
+        "page": 141
+      },
+      {
+        "number": 28,
+        "title": "Swing and Position Trading Applications",
+        "page": 146
+      },
+      {
+        "number": 29,
+        "title": "Entry Triggers, Orders and Invalidation",
+        "page": 151
+      },
+      {
+        "number": 30,
+        "title": "Position Sizing, Exits and Portfolio Risk",
+        "page": 155
+      },
+      {
+        "number": 31,
+        "title": "Classical Reversal Systems — S01–S06",
+        "page": 160
+      },
+      {
+        "number": 32,
+        "title": "Trend Continuation Systems — S07–S12",
+        "page": 165
+      },
+      {
+        "number": 33,
+        "title": "Volume and Order-Flow Systems — S13–S18",
+        "page": 170
+      },
+      {
+        "number": 34,
+        "title": "SMC and Cross-Market Systems — S19–S24",
+        "page": 175
+      },
+      {
+        "number": 35,
+        "title": "Multi-Timeframe and Regime Systems — S25–S30",
+        "page": 180
+      },
+      {
+        "number": 36,
+        "title": "Formalizing a Divergence Detector",
+        "page": 185
+      },
+      {
+        "number": 37,
+        "title": "Non-Repainting Pine Script Implementation",
+        "page": 190
+      },
+      {
+        "number": 38,
+        "title": "Python Scanner and Reproducible Data Pipeline",
+        "page": 195
+      },
+      {
+        "number": 39,
+        "title": "Backtesting Without Leakage",
+        "page": 200
+      },
+      {
+        "number": 40,
+        "title": "Evidence, Robustness and AI Assistance",
+        "page": 205
+      },
+      {
+        "number": 41,
+        "title": "Gold and Silver Chart Laboratory",
+        "page": 210
+      },
+      {
+        "number": 42,
+        "title": "Forex and Crypto Chart Laboratory",
+        "page": 215
+      },
+      {
+        "number": 43,
+        "title": "Equities and Index Futures Laboratory",
+        "page": 220
+      },
+      {
+        "number": 44,
+        "title": "Failed Divergence, Traps and Post-Trade Forensics",
+        "page": 225
+      },
+      {
+        "number": 45,
+        "title": "Your Personal Divergence Research Playbook",
+        "page": 230
+      }
+    ],
+    "strategy_count": 30
+  }
+}
