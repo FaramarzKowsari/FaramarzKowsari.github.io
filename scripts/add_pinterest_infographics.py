@@ -102,13 +102,18 @@ def render_section(config):
 
 def render_article_figure(pin, google_url):
     title = esc(pin["title"])
+    figure_cta = pin.get("figure_cta")
+    reading_link = (
+        f' <a class="pinterest-brief-reading-link" href="{esc(google_url)}" target="_blank" rel="noopener noreferrer">{esc(figure_cta)}</a>'
+        if figure_cta else ""
+    )
     return f'''      <figure class="pinterest-brief-figure">
         <a class="pinterest-brief-image" href="{esc(google_url)}" target="_blank" rel="noopener noreferrer" aria-label="Explore Divergence Trading From Zero on Google Play Books: {title}">
           <img src="{esc(pin["image_url"])}" alt="{esc(pin["alt_text"])}" loading="lazy" decoding="async">
         </a>
         <figcaption>
           <h4>{esc(pin["caption"])}</h4>
-          <p>{esc(pin["description"])}</p>
+          <p>{esc(pin["description"])}{reading_link}</p>
           <p class="pinterest-brief-credit">Source credit: {esc(pin["credit"])}. External visual reference.</p>
         </figcaption>
       </figure>'''
@@ -164,6 +169,7 @@ def render_grouped_section(config):
     .pinterest-brief-image:focus-visible,.pinterest-brief-nav a:focus-visible{{outline:3px solid #2082a0;outline-offset:3px}}
     .pinterest-brief-figure h4{{font-size:1.07rem;line-height:1.38;margin:.9rem 0 .35rem}}
     .pinterest-brief-figure p{{font-size:.96rem;margin:.55rem 0;line-height:1.65}}
+    .pinterest-brief-reading-link{{display:block;margin-top:.7rem;font-weight:650;text-decoration:underline;text-underline-offset:.16em}}
     .pinterest-brief-credit,.pinterest-brief-references,.pinterest-brief-source-note{{font-size:.85rem!important;line-height:1.55;opacity:.85}}
     .pinterest-brief-next{{padding:.95rem 1rem;border-left:4px solid #2082a0;border-radius:8px;background:rgba(72,145,170,.09);margin:1.15rem 0 0}}
     .pinterest-brief-next p{{margin:0 0 .65rem}}
@@ -338,3 +344,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+

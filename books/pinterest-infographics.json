@@ -40,7 +40,7 @@
   "divergence-trading-from-zero": {
     "language": "en",
     "section_title": "Divergence Trading Visual Lab — Illustrated Trading Briefs",
-    "intro": "Explore 13 illustrated study briefs that connect 28 carefully reviewed external visual references to Divergence Trading From Zero by Faramarz Kowsari. Each article examines a specific divergence concept, clarifies assumptions and points to further reading. Every illustration opens the official Google Play Books listing.",
+    "intro": "Why does price make a new high while momentum, volume or another market refuses to follow? Explore 28 visual explanations in 13 complementary trading articles covering RSI, MACD, cumulative volume delta (CVD), footprint charts, hidden divergence, SMT, Nasdaq futures, gold and crypto. Each chart connects a specific observation to the broader framework in Divergence Trading From Zero by Faramarz Kowsari. Select any illustration or its reading link to find the complete book on Google Play Books.",
     "source_note": "These externally hosted references retain the source marks visible on the supplied images; they are not presented as artwork by the book's author or as endorsements of any third-party product. Illustrations and proposed setups are educational; performance claims appearing in the source graphics are not validated here. They do not establish future trading returns.",
     "google_books_url": "https://play.google.com/store/books/details?id=p_hAEgAAQBAJ",
     "articles": [
@@ -53,27 +53,30 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/1200x/89/22/23/892223f26b848a1d31c3b5de8efc5c1c.jpg",
-            "title": "Four different geometries; four different research questions.",
-            "alt_text": "Regular versus hidden RSI divergence in four bullish and bearish candlestick panels; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "Four different geometries; four different research questions.",
-            "description": "The FinGrad graphic joins price and RSI pivots with vertical guides. Read the lower lows, higher lows, higher highs and lower highs as relationships, not as immediate orders. Regular bullish divergence compares a price lower low with an RSI higher low; regular bearish divergence reverses the comparison at highs. Hidden patterns require a separately identified trend before continuation can be hypothesized.",
-            "credit": "FinGrad / Tradejini (marks on image)"
+            "title": "Four RSI Divergence Patterns You Can Recognize at a Glance",
+            "alt_text": "Four candlestick and RSI panels: regular and hidden bullish and bearish divergence — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Four RSI Divergence Patterns You Can Recognize at a Glance",
+            "description": "This four-panel chart answers a question that trips up many traders: is the disagreement between price and RSI pointing to a possible reversal or to a continuation? In regular bullish divergence, price makes a lower low while RSI makes a higher low; regular bearish divergence compares higher price highs with lower RSI highs. Hidden bullish and bearish divergence reverse the geometry in an established trend. The vertical guides are the detail to notice: each comparison must use corresponding swings. Memorize the shapes, then investigate the context before interpreting them.",
+            "credit": "FinGrad / Tradejini (marks on image)",
+            "figure_cta": "Learn the four patterns in depth with Divergence Trading From Zero on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/736x/1f/ef/36/1fef36153f00dc5edac18a1df117b3ae.jpg",
-            "title": "A pattern dictionary becomes useful when it is paired with a process.",
-            "alt_text": "Divergence concept notebook with four RSI patterns, indicator choices and a setup checklist; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "A pattern dictionary becomes useful when it is paired with a process.",
-            "description": "The notebook adds a checklist to pattern recognition. Its indicator examples address different questions: RSI and MACD measure price-derived momentum while OBV incorporates volume. A research log should record pivot rules, context, indicator settings, trigger and what would invalidate the hypothesis. A checklist cannot establish that a strategy is profitable; it can make the assumptions reproducible.",
-            "credit": "HTP Trading (mark on image)"
+            "title": "The Divergence Trading Checklist: From Chart Pattern to Researchable Setup",
+            "alt_text": "Handwritten divergence notebook: four patterns, indicators and setup checklist — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "The Divergence Trading Checklist: From Chart Pattern to Researchable Setup",
+            "description": "This notebook turns divergence into a chart-reading routine rather than a guessing game. Its four diagrams classify the price–indicator mismatch; the indicator table and confirmation notes show how the same pattern can be studied through different measurements. RSI and MACD share price-derived momentum information, while OBV incorporates volume. A stronger research notebook records the swing rule, market context, independent confirmation, invalidation and costs. That is how a visually convincing pattern becomes a hypothesis you can investigate instead of an impression you only remember when it works.",
+            "credit": "HTP Trading (mark on image)",
+            "figure_cta": "Get the full divergence study framework in Faramarz Kowsari’s book on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/736x/55/21/93/55219388641944c904be9b99d34cc399.jpg",
-            "title": "A quick visual road map for classifying the disagreement.",
-            "alt_text": "ForexBee road map showing regular and hidden bullish and bearish price and oscillator swings; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "A quick visual road map for classifying the disagreement.",
-            "description": "Use the schematic to compare low with low or high with high. A divergence can be visible even when the underlying series are on different scales; standardized pivot matching matters more than the raw slope angle. A separately defined trend filter is especially important for distinguishing hidden continuation candidates from regular reversal candidates.",
-            "credit": "ForexBee (mark on image)"
+            "title": "Regular vs. Hidden Divergence: The One-Page Pattern Map",
+            "alt_text": "ForexBee roadmap of regular and hidden bullish and bearish divergence — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Regular vs. Hidden Divergence: The One-Page Pattern Map",
+            "description": "Save this map for the next time a chart makes a confusing second high or low. The four schematic pairs reveal that divergence is a comparison, not a special shape on an indicator. A lower price low paired with a higher oscillator low has a different meaning from a higher price low paired with a lower oscillator low. The first raises a reversal question; the second raises a continuation question if an uptrend already exists. Compare matched highs or lows instead of the apparent steepness of the drawn lines.",
+            "credit": "ForexBee (mark on image)",
+            "figure_cta": "Explore the complete regular and hidden divergence playbook in Divergence Trading From Zero on Google Play Books."
           }
         ]
       },
@@ -86,35 +89,39 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/736x/ce/31/10/ce311065339b5b73d8c169b5143bdcbf.jpg",
-            "title": "The third family: equal extremes are worth studying, too.",
-            "alt_text": "Divergence sheet comparing regular, hidden and exaggerated bullish and bearish line geometries; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "The third family: equal extremes are worth studying, too.",
-            "description": "An exaggerated bearish pattern commonly compares approximately equal price highs with a lower indicator high; an exaggerated bullish pattern compares approximately equal price lows with a higher indicator low. In real data, equality depends on the minimum tick, instrument scale and an explicit tolerance. Replacing exact equality with a predeclared band avoids inventing a pattern after a reversal.",
-            "credit": "Original creator not identified on image"
+            "title": "Six Divergence Geometries: Regular, Hidden and Exaggerated",
+            "alt_text": "Six blue price and red oscillator diagrams: regular, hidden and exaggerated divergence — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Six Divergence Geometries: Regular, Hidden and Exaggerated",
+            "description": "The third row of this dark chart is the part many beginner cheat sheets omit: exaggerated divergence. Instead of demanding a fresh price high or low, it compares approximately equal price extremes with changing indicator peaks or troughs. That is particularly interesting around repeated tests of a level. In a real chart, two prices may differ by a tick or two, so define an equality tolerance in advance. The six geometries help classify what you actually observe; none supplies a measured probability of reversal by itself.",
+            "credit": "Original creator not identified on image",
+            "figure_cta": "Discover the equal-extreme patterns and their limitations in Divergence Trading From Zero on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/1200x/86/f4/49/86f449df0d079509ade38eeeffd18c9a.jpg",
-            "title": "A clean reference for checking the direction of both series.",
-            "alt_text": "Six-panel divergence cheat sheet with bearish and bullish regular, hidden and exaggerated patterns; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "A clean reference for checking the direction of both series.",
-            "description": "The blue and red traces separate price geometry from indicator geometry. A useful audit asks which extrema are paired, whether the second pivot was confirmed at the time, and how strict the equality threshold is. For a causal backtest, record the discovery bar rather than pretending the signal was known at the pivot itself.",
-            "credit": "Original creator not identified on image"
+            "title": "The Six-Pattern Divergence Cheat Sheet: Spot the Difference Between Similar Swings",
+            "alt_text": "Six-cell bullish and bearish divergence cheat sheet with price and oscillator swings — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "The Six-Pattern Divergence Cheat Sheet: Spot the Difference Between Similar Swings",
+            "description": "The side-by-side layout makes a useful exercise possible: cover the row headings and classify each pair of swings yourself. Notice how regular and exaggerated patterns differ in the second price extreme, while hidden divergence needs independent trend context. The connecting dashed lines make the comparison easy, but they can only be drawn responsibly once the relevant pivots are known. A pattern that appears obvious after a reversal may not have been identifiable beforehand. Timing is part of the setup, not a footnote.",
+            "credit": "Original creator not identified on image",
+            "figure_cta": "Study pivot recognition and confirmation timing in the full book on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/736x/4e/a5/d1/4ea5d1d213d146c5c746c3e91b80c0c5.jpg",
-            "title": "A memorable shape is helpful; the measured pivots are what count.",
-            "alt_text": "Bear rhomb and bull butterfly divergence mnemonic with regular, hidden and extended swing diagrams; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "A memorable shape is helpful; the measured pivots are what count.",
-            "description": "The mnemonic uses paired line shapes to distinguish downside and upside hypotheses. Terminology varies among charting communities, so use the geometry rather than assuming that a word such as convergence has one universal meaning. A pattern is identifiable through the labeled extrema even when a mnemonic changes.",
-            "credit": "Original creator not identified on image"
+            "title": "Bear Rhomb and Bull Butterfly: A Visual Memory Trick for Divergence",
+            "alt_text": "Bear rhomb and bull butterfly mnemonic for divergence and extended swing patterns — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Bear Rhomb and Bull Butterfly: A Visual Memory Trick for Divergence",
+            "description": "This mnemonic uses familiar shapes to make the two sets of price and oscillator swings easier to remember. The bear rhomb organizes bearish relationships; the bull butterfly organizes bullish ones, including hidden and extended variants. The picture is useful precisely because it separates the two traces. However, charting communities do not always use the terms convergence and divergence identically. If the name confuses you, return to the actual highs and lows and identify the trend independently.",
+            "credit": "Original creator not identified on image",
+            "figure_cta": "Build a more reliable pattern vocabulary with Divergence Trading From Zero on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/1200x/cb/4d/f8/cb4df876c6fbc0e38e8b5c5ad3880224.jpg",
-            "title": "A strength label is a hypothesis, not a proven ranking.",
-            "alt_text": "Divergence matrix for bullish and bearish strong, medium, weak and hidden configurations; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "A strength label is a hypothesis, not a proven ranking.",
-            "description": "The matrix categorizes patterns by the relationship between price and oscillator swings. Labels such as strong, medium and weak are heuristic names; they are not measured probabilities. An objective comparison would keep the same market, pivot method, trade trigger, execution assumptions and cost model, then evaluate each geometry on held-out observations.",
-            "credit": "Original creator not identified on image"
+            "title": "Strong, Medium or Weak Divergence? What the Chart Labels Really Mean",
+            "alt_text": "Divergence matrix: bullish and bearish strong, medium, weak and hidden swing patterns — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Strong, Medium or Weak Divergence? What the Chart Labels Really Mean",
+            "description": "This matrix places several variations of price and oscillator disagreement next to each other, from unequal price extremes to flatter swings. The labels strong, medium and weak are memorable, but they are descriptions used by the graphic, not verified win-rate rankings. The interesting research question is whether one geometry consistently adds more information than another when the market, entry rule, holding period and costs are held constant. A clean comparison may reveal very different results across market regimes.",
+            "credit": "Original creator not identified on image",
+            "figure_cta": "Learn how to compare divergence models and test their expectancy in the book on Google Play Books."
           }
         ]
       },
@@ -136,27 +143,30 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/736x/e5/d3/91/e5d391a050200466d8792a2daaa8b0e2.jpg",
-            "title": "When price sets a fresh low, compare the momentum behind it.",
-            "alt_text": "RSI divergence masterclass with lower price lows, higher RSI lows, support and confirmation candles; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "When price sets a fresh low, compare the momentum behind it.",
-            "description": "The support-zone example pairs a lower price low with a higher RSI low and illustrates a later candle-level trigger. RSI is computed from recent gains and losses, so a higher low does not directly measure seller identity or exhaustion. The image's reference to an 80%+ win rate is not substantiated here; no such performance claim is endorsed. A meaningful study tests the added value of the divergence against the same support and candle rules without it.",
-            "credit": "BSL LAB (mark on image)"
+            "title": "RSI Bullish Divergence at Support: When a New Low Hides Weaker Momentum",
+            "alt_text": "RSI bullish divergence at support: lower price lows, higher RSI lows and reversal candle — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "RSI Bullish Divergence at Support: When a New Low Hides Weaker Momentum",
+            "description": "Price falls toward a support zone and tests a lower low, yet the corresponding RSI trough stands higher. That disagreement is the heart of this illustration. The subsequent bullish candle and location at support are separate observations, not outcomes promised by RSI. An oscillator below 30 can help define a study context, but a divergence need not occur below 30. The graphic also mentions an 80%+ win rate; that figure is unverified and should not be treated as expected trading performance. Compare examples that reversed with those that simply continued lower.",
+            "credit": "BSL LAB (mark on image)",
+            "figure_cta": "Go beyond the diagram with the RSI, confluence and failure-case chapters in Divergence Trading From Zero on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/736x/93/0e/fb/930efb2fd55581d7e4346aa5f02b792f.jpg",
-            "title": "The second valley is the clue; a confirmed pivot is the starting point for research.",
-            "alt_text": "Bullish RSI divergence cheat sheet with two price lows, two RSI valleys and a reversal confirmation example; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "The second valley is the clue; a confirmed pivot is the starting point for research.",
-            "description": "The diagram illustrates a matched pair of lows near the traditional 30 RSI reference level. Oversold readings are not prerequisites for divergence, and a higher-timeframe pattern does not guarantee a large reversal. Record the second pivot's actual confirmation time, distinguish the observation from any later trigger, and test the result on samples that include failed reversals.",
-            "credit": "BSL LAB (mark on image)"
+            "title": "RSI Bullish Divergence: Two Valleys, One Crucial Difference",
+            "alt_text": "Bullish RSI divergence: two declining price lows, rising RSI valleys and confirmation — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "RSI Bullish Divergence: Two Valleys, One Crucial Difference",
+            "description": "The two valleys are the evidence to inspect here. Price extends the downtrend on its second swing while the 14-period RSI fails to form an equally deep trough. The illustration then adds a confirmed candle and a proposed stop level. Distinguish the moment the second pivot becomes observable from the moment price later confirms or rejects the idea. The oversold preference and higher-timeframe context are testable filters, not guarantees that the reversal will happen. That distinction matters when reviewing a chart in real time.",
+            "credit": "BSL LAB (mark on image)",
+            "figure_cta": "Read the step-by-step RSI divergence method and multi-timeframe studies in the book on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/736x/db/3d/2c/db3d2c81b563ee13fb14d852c2cae220.jpg",
-            "title": "First observe the price; then inspect the corresponding RSI.",
-            "alt_text": "Step-by-step bullish RSI divergence illustration showing lower price lows and higher RSI lows; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "First observe the price; then inspect the corresponding RSI.",
-            "description": "This visual separates the downtrend from momentum non-confirmation. A higher oscillator trough may indicate that recent losses have become less dominant under the chosen RSI parameters. It does not tell us whether the next candle will rise, whether demand is institutional or whether the downside has ended. That distinction makes a causal, falsifiable hypothesis possible.",
-            "credit": "@fin.skywalker (mark on image)"
+            "title": "How to Spot Bullish RSI Divergence Before Confusing It with a Buy Signal",
+            "alt_text": "Two-step RSI divergence example: lower candlestick lows and higher oscillator lows — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "How to Spot Bullish RSI Divergence Before Confusing It with a Buy Signal",
+            "description": "The upper chart asks you to establish that price is making lower lows. The lower chart asks a different question: is the RSI registering the same deterioration in momentum? A higher RSI low means those measurements disagree under the selected settings. It does not directly reveal the identities of buyers and sellers. A later structure break or other predeclared trigger can be examined separately. That separation helps avoid calling every attractive mismatch a trade and forgetting the examples that fail.",
+            "credit": "@fin.skywalker (mark on image)",
+            "figure_cta": "Discover how Faramarz Kowsari develops observation, confirmation and invalidation in Divergence Trading From Zero on Google Play Books."
           }
         ]
       },
@@ -169,19 +179,21 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/736x/4f/71/86/4f7186db378bc4e26660b205ab9f8c14.jpg",
-            "title": "Higher price highs can coexist with lower momentum peaks.",
-            "alt_text": "Regular RSI bearish divergence with price higher highs, RSI lower highs and trendline support; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "Higher price highs can coexist with lower momentum peaks.",
-            "description": "The image pairs two rising price highs with falling RSI highs and shows a later break of a rising trendline. The break is separate evidence, not a consequence guaranteed by the oscillator. A useful comparison isolates whether the higher-price-high/lower-RSI-high pattern improves a trendline-break rule after costs and on out-of-sample periods. The chart is an illustration, not a documented trade result.",
-            "credit": "Original creator not identified on image"
+            "title": "Bearish RSI Divergence: What Happens When Momentum Stops Confirming New Highs?",
+            "alt_text": "Bearish RSI divergence: higher price highs, lower RSI peaks and trendline break — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Bearish RSI Divergence: What Happens When Momentum Stops Confirming New Highs?",
+            "description": "Here, price extends its advance with a higher high while RSI reaches a lower high. The rising trendline and later downside break make the example especially useful: the oscillator disagreement appears first, while the structural event belongs to a later phase. An uptrend can keep rising through several bearish divergences, so the graphic is not a promise of the plotted decline. In a replay study, mark the earliest confirmed observation of each event and compare similar trendline breaks without divergence.",
+            "credit": "Original creator not identified on image",
+            "figure_cta": "Explore bearish divergence, reversal triggers and failed signals in Divergence Trading From Zero on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/736x/0f/d9/eb/0fd9eb4c85d5b75f4c992ab578eeeaa0.jpg",
-            "title": "Same measurement principle, opposite directions.",
-            "alt_text": "Side-by-side bullish and bearish RSI divergence with HH LH and LL HL comparisons; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "Same measurement principle, opposite directions.",
-            "description": "The paired visual reinforces the symmetry of regular bullish and bearish divergence. Inspect the corresponding price highs or lows before interpreting RSI. Phrases about buyers or sellers entering are interpretations: price-derived RSI does not reveal participant identity, and strength may resume despite the disagreement. Learn to record observable geometry rather than presumed intent.",
-            "credit": "@fin.skywalker (mark on image)"
+            "title": "Bullish vs. Bearish RSI Divergence: The Mirror-Image Momentum Test",
+            "alt_text": "Side-by-side bearish and bullish RSI divergence, comparing price and momentum swings — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Bullish vs. Bearish RSI Divergence: The Mirror-Image Momentum Test",
+            "description": "The symmetry in this image makes the concept easy to practice. On the bearish side, a higher price high meets a lower RSI high; on the bullish side, a lower price low meets a higher RSI low. Both show non-confirmation by price-derived momentum. Neither proves that a particular group of traders has entered the market. Notice the separate price reactions in the panels: they illustrate what might happen after identification, not what must follow. The same measurement discipline applies on both sides of a market.",
+            "credit": "@fin.skywalker (mark on image)",
+            "figure_cta": "Master both directions with the illustrated RSI and market-structure studies in the book on Google Play Books."
           }
         ]
       },
@@ -199,11 +211,12 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/736x/72/8a/21/728a21afa983cd9e4bfd82092d50f72d.jpg",
-            "title": "NQ momentum shifts are easier to label than to test in real time.",
-            "alt_text": "NQ RSI divergence trading setup with four patterns, 5-minute and 15-minute examples and risk notes; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "NQ momentum shifts are easier to label than to test in real time.",
-            "description": "The chart combines regular and hidden RSI setups, common 14-bar RSI settings and illustrated reward/risk targets. Comparing five- and fifteen-minute signals is a research choice, not an automatic improvement. Use consistent session definitions, include market-specific fees, spreads and slippage, and keep the sample chronological. A plotted reward/risk target is not the realized distribution of results.",
-            "credit": "Original creator not identified on image"
+            "title": "NQ Futures RSI Divergence: Four Patterns for Fast-Moving Nasdaq Charts",
+            "alt_text": "NQ futures RSI chart guide: four regular and hidden patterns and risk notes — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "NQ Futures RSI Divergence: Four Patterns for Fast-Moving Nasdaq Charts",
+            "description": "The NQ chart brings four divergence geometries into a fast intraday environment. Its diagrams distinguish regular reversal candidates from hidden continuation candidates, while the study notes discuss RSI settings, timeframes and payoff planning. On a five- or fifteen-minute chart, the apparent turning point may precede the moment a pivot is confirmed. A useful replay accounts for that delay, the trading session, transaction costs and realistic execution. The printed reward-to-risk examples describe hypothetical plans, not demonstrated results.",
+            "credit": "Original creator not identified on image",
+            "figure_cta": "Study index-futures divergence, intraday execution and robust testing in Divergence Trading From Zero on Google Play Books."
           }
         ]
       },
@@ -216,11 +229,12 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/736x/ab/a9/84/aba9841e7cfced94c1620713d8b4ede7.jpg",
-            "title": "Momentum disagreement meets a volume-weighted price reference.",
-            "alt_text": "VWMA and RSI divergence chart comparing long and short candidates with moving-average closes; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "Momentum disagreement meets a volume-weighted price reference.",
-            "description": "The diagram illustrates a possible VWMA crossing following an RSI divergence, on both sides of the market. The VWMA over a window equals the sum of price multiplied by volume divided by total volume; its behavior depends on the feed and the window. A useful experiment compares the moving-average rule alone against the same rule with a divergence filter, using identical timing, costs and holding rules.",
-            "credit": "Original creator not identified on image"
+            "title": "VWMA + RSI Divergence: Can Volume-Weighted Price Improve a Momentum Setup?",
+            "alt_text": "VWMA and RSI divergence chart with long and short examples and moving-average crossings — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "VWMA + RSI Divergence: Can Volume-Weighted Price Improve a Momentum Setup?",
+            "description": "This illustration combines a momentum disagreement with a price crossing of the volume-weighted moving average. The VWMA weights prices by trading volume; the RSI summarizes recent gains and losses. The reversal candidate and the moving-average crossing are therefore related but distinct observations. The key question is whether adding the divergence improves a plain VWMA rule after costs, rather than just making two lines look convincing on the same chart. A study also needs to specify how the volume feed and averaging window are constructed.",
+            "credit": "Original creator not identified on image",
+            "figure_cta": "Explore volume-weighted context, indicator redundancy and strategy comparisons in the book on Google Play Books."
           }
         ]
       },
@@ -233,19 +247,21 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/736x/75/0e/90/750e90ad19e97abe4b356dfd98157834.jpg",
-            "title": "A trendline and a support zone provide context, not certainty.",
-            "alt_text": "Hidden bullish divergence with higher price lows, lower indicator lows, rising trendline and support zone; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "A trendline and a support zone provide context, not certainty.",
-            "description": "The chart shows price maintaining a higher low while the indicator makes a lower low near an overlapping trendline and zone. Such confluence is a candidate context filter, not proof of support. Define how zones are selected before the second swing forms, and compare results with a simple trend-continuation baseline to avoid retrospectively placing the trendline.",
-            "credit": "Watermark preserved as supplied; creator not independently verified"
+            "title": "Hidden Bullish Divergence: The Pullback That Keeps Its Higher Low",
+            "alt_text": "Hidden bullish divergence: higher price low, lower RSI low, trendline and support — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Hidden Bullish Divergence: The Pullback That Keeps Its Higher Low",
+            "description": "Unlike the classic bullish reversal pattern, the price chart here preserves a higher low within an uptrend even as the oscillator forms a lower low. The marked support zone and rising trendline explain why the illustration studies continuation rather than the end of a downtrend. Notice that the trendline, zone and oscillator must be defined before the example's rebound, not drawn to fit it afterward. Hidden divergence offers a way to investigate whether momentum resets during a pullback without destroying the prior price structure.",
+            "credit": "Watermark preserved as supplied; creator not independently verified",
+            "figure_cta": "Go deeper into hidden divergence and trend-continuation research with Divergence Trading From Zero on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/1200x/86/70/41/86704173014c737de259f995f33d7434.jpg",
-            "title": "The retracement level is a testable location, not a magic number.",
-            "alt_text": "Fibonacci pullback illustration with 50 percent retracement and hidden bullish RSI divergence; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "The retracement level is a testable location, not a magic number.",
-            "description": "This example overlays Fibonacci retracement levels with a higher price low and a lower RSI low. The 50% retracement is a conventional reference, not itself a Fibonacci ratio, and the illustrated stop level is a proposed case rather than a universal rule. A robust study specifies the impulse endpoints prospectively and tests sensitivity to nearby retracement thresholds.",
-            "credit": "FinGrad source mark visible on image"
+            "title": "Fibonacci Pullbacks and Hidden RSI Divergence: The 50% Retracement Case",
+            "alt_text": "Fibonacci pullback to 50 percent with hidden bullish RSI divergence and proposed stop — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Fibonacci Pullbacks and Hidden RSI Divergence: The 50% Retracement Case",
+            "description": "The chart connects a pullback into a marked retracement area with hidden bullish divergence: price maintains a higher low while RSI drops to a lower low. The 50% line is a conventional retracement reference rather than a Fibonacci ratio itself. The image marks a possible entry and stop, but the value of this example lies in the relationship between location, trend geometry and momentum. To test the location honestly, define the impulse endpoints in advance and examine nearby retracement levels as well.",
+            "credit": "FinGrad source mark visible on image",
+            "figure_cta": "Study Fibonacci context and hidden-divergence continuation models in Divergence Trading From Zero on Google Play Books."
           }
         ]
       },
@@ -263,27 +279,30 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/1200x/f6/56/ea/f656eacb2e3314a92db889a0c92a90cd.jpg",
-            "title": "Two directions, three MACD components and a separate confirmation step.",
-            "alt_text": "MACD divergence study with bullish and bearish price swings, MACD line and histogram panels; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "Two directions, three MACD components and a separate confirmation step.",
-            "description": "This diagram uses the common 12, 26 and 9 parameter convention. Compare like with like: MACD-line highs with MACD-line highs, not one line extremum with a histogram extremum. A later support break or resistance reclaim may be studied as a distinct event. The broker advertisement in the source image is third-party content and is not part of the book or its recommendations.",
-            "credit": "Mr. MonarchFx / XM Global (marks on image)"
+            "title": "MACD Bullish and Bearish Divergence: Read the Line Before the Histogram",
+            "alt_text": "MACD bullish and bearish divergence charts with lines, histograms and confirmation — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "MACD Bullish and Bearish Divergence: Read the Line Before the Histogram",
+            "description": "The two charts show how a fresh price extreme can arrive without a corresponding extreme in MACD. The indicator has three related components: the MACD line, the signal line and the histogram measuring their difference. A higher histogram trough is not necessarily the same event as a higher MACD-line trough, and a crossover is another event again. Use the same component for both pivots, then examine any separate price-based confirmation. The broker advertising on the source image is unrelated to the book.",
+            "credit": "Mr. MonarchFx / XM Global (marks on image)",
+            "figure_cta": "Learn the MACD definitions, divergence timing and confirmation models in the book on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/736x/e3/80/0c/e3800c912f216141bfbcc379385aebb6.jpg",
-            "title": "Three observations that answer different analytical questions.",
-            "alt_text": "MACD strategy infographic covering divergence, signal-line crossovers and weakening histogram momentum; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "Three observations that answer different analytical questions.",
-            "description": "A crossover compares MACD with its signal line; divergence compares price extrema with indicator extrema. A histogram moving toward zero means the two lines are converging, even when MACD remains positive or negative. Inspect the actual plotted swing values rather than relying on arrows or assuming that every contraction indicates a reversal.",
-            "credit": "Independent Investor (mark on image)"
+            "title": "MACD's Three Signals: Divergence, Crossovers and Weakening Histogram Momentum",
+            "alt_text": "Three MACD signals: divergence, signal-line crossovers and shrinking histograms — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "MACD's Three Signals: Divergence, Crossovers and Weakening Histogram Momentum",
+            "description": "Three chart signals often get lumped together under the word momentum. This graphic shows why that is a mistake. Divergence compares corresponding extrema in price and an indicator. A crossover compares the MACD line with its signal line. A shrinking histogram indicates that the two lines are moving closer together, which can occur even while MACD remains above or below zero. Treating those events as independent votes would exaggerate their evidential value. Their definitions and timing are the things worth saving from this graphic.",
+            "credit": "Independent Investor (mark on image)",
+            "figure_cta": "Read the MACD and indicator-comparison chapters of Divergence Trading From Zero on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/736x/cb/fc/18/cbfc18d8428a57f28476262a3b0f3672.jpg",
-            "title": "MACD gives the structure of the momentum measurement—not a guarantee.",
-            "alt_text": "Bullish and bearish MACD divergence with signal-line cross examples and zero-line context; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "MACD gives the structure of the momentum measurement—not a guarantee.",
-            "description": "The paired examples combine pivot disagreement with a later signal-line cross and suggest examining the zero line. Results depend on smoothing, volatility, timeframe and trading costs. The image includes language about unusually high or tripled win rates; these claims are not established here. Strategy performance would require a transparent comparison and independent validation.",
-            "credit": "BSL LAB (mark on image)"
+            "title": "The MACD Divergence Setup: Why the Zero Line and Crossover Matter",
+            "alt_text": "Bullish and bearish MACD divergence, signal-line crosses and zero-line context — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "The MACD Divergence Setup: Why the Zero Line and Crossover Matter",
+            "description": "The paired charts put bullish and bearish MACD divergence beside the signal-line crossover and zero-line context. That combination illustrates several ways to describe a changing momentum regime, without making them interchangeable. A crossover may lag a divergence, and an apparent reversal at one timeframe may disappear in another. The graphic's suggestion of tripled win rates is unverified: an honest evaluation compares the same rule with and without the proposed filter under consistent execution assumptions.",
+            "credit": "BSL LAB (mark on image)",
+            "figure_cta": "Discover how to evaluate MACD divergence and competing confirmation rules in the book on Google Play Books."
           }
         ]
       },
@@ -301,19 +320,21 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/736x/24/c6/2a/24c62a0db2e3ef99b92bca66879a58c6.jpg",
-            "title": "CVD makes the familiar divergence geometry a different kind of research question.",
-            "alt_text": "Cumulative delta divergence road map with regular and hidden bullish and bearish comparisons; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "CVD makes the familiar divergence geometry a different kind of research question.",
-            "description": "The diagram contrasts candle-price swings with cumulative delta patterns. Before comparing extrema, establish whether CVD is based on tick-classified aggressor-side trade data or a lower-timeframe estimate, and where its accumulation resets. Crossing a reset can make a comparison meaningless. Different vendors may produce different CVD traces despite similar price charts.",
-            "credit": "ForexBee (mark on image)"
+            "title": "Cumulative Delta Divergence: Four Order-Flow Patterns in One Map",
+            "alt_text": "Four regular and hidden cumulative volume delta (CVD) divergence patterns — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Cumulative Delta Divergence: Four Order-Flow Patterns in One Map",
+            "description": "The four numbered examples reuse familiar divergence geometry, but replace a price-derived oscillator with cumulative signed volume. That changes the question: has the measured aggression of buyers and sellers confirmed the price swing? The answer depends on how trades or lower-timeframe volume are classified, and when the CVD series resets. Two feeds can produce different cumulative traces. Compare pivots within a consistent accumulation interval and distinguish a visible discrepancy from a claim about its cause.",
+            "credit": "ForexBee (mark on image)",
+            "figure_cta": "Explore delta, CVD, footprint charts and order-flow research in Divergence Trading From Zero on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/1200x/ea/b2/47/eab2476dd5a92aab34856b7f047d5c32.jpg",
-            "title": "A non-confirmation is an alert to investigate—not an entry by itself.",
-            "alt_text": "Price higher high versus cumulative delta lower high with level rejection and failed-price confirmation illustrations; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "A non-confirmation is an alert to investigate—not an entry by itself.",
-            "description": "A lower CVD high relative to a higher price high says that the signed-volume measure did not match the price extreme. It does not on its own demonstrate that sell-side aggressors dominate every bar or that a reversal is inevitable. The image's rejection, price-failure and weak-delta sketches help separate subsequently observable conditions from the initial divergence.",
-            "credit": "Original creator not identified on image"
+            "title": "CVD Divergence Is Not an Entry: What the Price High Leaves Unconfirmed",
+            "alt_text": "Price higher high versus CVD lower high with rejection and confirmation sketches — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "CVD Divergence Is Not an Entry: What the Price High Leaves Unconfirmed",
+            "description": "This diagram captures one of the most useful distinctions in order-flow analysis. Price forms a higher high while the CVD series makes a lower high, indicating non-confirmation by the chosen signed-volume measure. It does not establish that every intervening bar was seller-dominated. The three small sketches below the chart illustrate later rejection, price failure and continued delta weakness as separate evidence to examine. A divergence can persist while price continues rising. Context and confirmation cannot be replaced by the attractive lines themselves.",
+            "credit": "Original creator not identified on image",
+            "figure_cta": "Learn to separate order-flow observation from execution and invalidation in the book on Google Play Books."
           }
         ]
       },
@@ -331,11 +352,12 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/1200x/66/38/c7/6638c7b33f1abcfe51a4e1f3befd0e51.jpg",
-            "title": "The price moves higher, but the footprint and cumulative delta tell a more complicated story.",
-            "alt_text": "Crypto order-flow delta divergence footprint illustration for a BTC perpetual contract and cumulative delta bars; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "The price moves higher, but the footprint and cumulative delta tell a more complicated story.",
-            "description": "The sample footprint pairs numbers at price levels with a declining CVD trace as price reaches a new high. Study whether the underlying feed classifies trades reliably, which contract is displayed, and how the aggregate delta is anchored. Absorption and exhaustion are distinct hypotheses: observing aggressive trades versus their price impact requires more than a colored histogram. The quoted prices are illustration labels, not verified live market data.",
-            "credit": "BikoTrading Course (mark on image)"
+            "title": "Bitcoin Footprint Charts: Why New Price Highs and Delta Can Disagree",
+            "alt_text": "BTC perpetual footprint chart with volume at price levels and declining cumulative delta — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Bitcoin Footprint Charts: Why New Price Highs and Delta Can Disagree",
+            "description": "An ordinary candlestick compresses many transactions into four prices. This footprint example exposes volume at individual price levels and places the activity beside a cumulative delta trace that fails to confirm the new price high. The difference may motivate a study of absorption, changing aggressor flow or exhaustion, but these are separate explanations. The contract, exchange and trade-classification method matter; a single venue cannot represent all Bitcoin trading. The numbers printed in the picture are illustration labels, not verified current market prices.",
+            "credit": "BikoTrading Course (mark on image)",
+            "figure_cta": "Explore crypto order flow, footprint interpretation and data limitations in Divergence Trading From Zero on Google Play Books."
           }
         ]
       },
@@ -348,19 +370,21 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/736x/62/4c/cc/624cccae1444bb2887ae4454f368f26d.jpg",
-            "title": "Same-time comparisons matter more than catching an impressive-looking mismatch.",
-            "alt_text": "SMT divergence chalkboard explaining correlated assets, bullish and bearish comparisons and NQ ES or currency pairs; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "Same-time comparisons matter more than catching an impressive-looking mismatch.",
-            "description": "The chalkboard introduces positively correlated pairs and an inverse example. Align dates, sessions and swing intervals; for an inverse relationship compare the appropriately opposite extreme rather than mechanically using low against low. A sweep is an observable break of a prior level, not proof that a particular class of participant engineered it.",
-            "credit": "Maor Saadia mentioned on image"
+            "title": "SMT Divergence Explained: When Related Markets Stop Confirming Each Other",
+            "alt_text": "SMT divergence chalkboard with bullish and bearish intermarket patterns and ES/NQ — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "SMT Divergence Explained: When Related Markets Stop Confirming Each Other",
+            "description": "SMT divergence differs from RSI divergence because two instruments are being compared rather than price and its own momentum indicator. This chalkboard highlights a new high or low in one market that a normally related market fails to confirm. The essential detail is time alignment: compare equivalent sessions and swings. For an inverse relationship the expected comparison is against the opposite extreme. Correlation can shift, and a liquidity sweep is an observable price event rather than proof of hidden institutional intent.",
+            "credit": "Maor Saadia mentioned on image",
+            "figure_cta": "Study SMT, cross-market correlation and liquidity-sweep context in Divergence Trading From Zero on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/736x/64/e4/f0/64e4f0f8e6b7f32560b008bf7a26321a.jpg",
-            "title": "Two index futures can be related without being identical.",
-            "alt_text": "Dual-chart ES and NQ SMT illustration showing normal correlation, non-confirmation and subsequent price reaction; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "Two index futures can be related without being identical.",
-            "description": "The dual chart illustrates ES making a fresh low while NQ holds a higher low. The later reaction is a separate phase and should not be built into the initial pattern definition. Sector weights and event-specific sensitivity can explain disagreement without any claim about institutional accumulation. Test the pattern with predefined related instruments and time alignment.",
-            "credit": "Original creator not identified on image"
+            "title": "ES vs. NQ SMT Divergence: When the S&P 500 Makes a New Low but Nasdaq Does Not",
+            "alt_text": "ES lower low versus NQ higher low: synchronized bullish SMT divergence example — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "ES vs. NQ SMT Divergence: When the S&P 500 Makes a New Low but Nasdaq Does Not",
+            "description": "The paired charts begin by showing ES and NQ moving together. They then show ES breaking a prior low while NQ holds a higher low, the kind of non-confirmation that gives SMT its visual appeal. Yet index composition and news sensitivity can create temporary differences without proving a reversal is coming. The later reaction shown on the sheet is a different phase of the example. Compare timestamp-aligned futures charts and define what constitutes a matched swing before seeing the subsequent movement.",
+            "credit": "Original creator not identified on image",
+            "figure_cta": "Discover the book’s SMT and index-futures studies on Google Play Books."
           }
         ]
       },
@@ -373,27 +397,30 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/736x/1e/2b/a9/1e2ba9332b96e5e74dcfff756757f98e.jpg",
-            "title": "Part one: establish the relationship before interpreting the disagreement.",
-            "alt_text": "SMT divergence core concept diagram comparing gold swings with a second correlated market at the same time; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "Part one: establish the relationship before interpreting the disagreement.",
-            "description": "The overview contrasts a low in gold with a non-confirming extreme in a second instrument. DXY and EUR/USD cannot be substituted mechanically: their expected relationship to gold may have different signs and may change over time. Choose the correct comparator and sign in advance. The image's manipulation interpretation is not demonstrated by the plotted geometry.",
-            "credit": "@niccofx (mark on image)"
+            "title": "Gold SMT: First Understand Which Markets You Are Comparing",
+            "alt_text": "Gold SMT concept chart with XAUUSD and a non-confirming currency comparison — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Gold SMT: First Understand Which Markets You Are Comparing",
+            "description": "The core concept is a synchronized disagreement: the gold chart marks a new low, while the comparison market fails to confirm the expected counterpart. The image mentions both DXY and EUR/USD, but these are not interchangeable because their relationships with gold can differ in sign and may shift over time. Establish that expected relationship first. Then compare the appropriate extrema within matched time windows. The pattern can raise a useful intermarket question; the diagram alone does not prove that anyone manipulated the move.",
+            "credit": "@niccofx (mark on image)",
+            "figure_cta": "Explore gold, the dollar and intermarket divergence with Faramarz Kowsari’s full book on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/736x/e0/31/f1/e031f15509d8af395b996c62fe75f861.jpg",
-            "title": "Part two: the bullish candidate is a hypothesis after a matched comparison.",
-            "alt_text": "Bullish SMT gold example showing a new low, a non-confirming comparison market and a wick reclaim; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "Part two: the bullish candidate is a hypothesis after a matched comparison.",
-            "description": "The diagram shows a gold low beyond a prior swing, a reclaim and a second-market comparison. Establish what counts as a comparable low without hindsight; distinguish the wick and reclaim from any later confirmed structural event. An illustrated 3R target is a proposed payoff geometry, not realized returns. No specific trading session or setup is proven superior here.",
-            "credit": "@niccofx (mark on image)"
+            "title": "Bullish Gold SMT: The Difference Between a New Low, a Reclaim and Confirmation",
+            "alt_text": "Bullish gold SMT: swept low, wick reclaim, comparison-market mismatch and illustrated target — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Bullish Gold SMT: The Difference Between a New Low, a Reclaim and Confirmation",
+            "description": "This gold example adds a liquidity-sweep-style move to an SMT disagreement. Look at the three observations separately: gold extends below a prior low, the level is reclaimed, and the comparison chart behaves differently under the assumed relationship. The later structure event and 3R target are illustrated possibilities, not realized returns. A wick by itself cannot establish a reversal or trader intent. The educational value lies in studying how each event can be defined and identified without looking ahead.",
+            "credit": "@niccofx (mark on image)",
+            "figure_cta": "Learn the gold SMT, liquidity and confirmation framework in Divergence Trading From Zero on Google Play Books."
           },
           {
             "image_url": "https://i.pinimg.com/736x/53/54/75/535475d1e168dbc7fa1d888575682da5.jpg",
-            "title": "Part three: higher-high non-confirmation and a later downside reaction.",
-            "alt_text": "Bearish SMT gold example showing a higher high, a lower comparison-market high and a subsequent price move; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "Part three: higher-high non-confirmation and a later downside reaction.",
-            "description": "In the bearish illustration, gold makes a higher high that the second chart does not confirm under the depicted relationship. An independently specified reclaim or failure can be recorded later, using only information available at that bar. Claims that a setup occurs weekly, is the most reliable or reveals institutional intent are not validated by this diagram.",
-            "credit": "@niccofx (mark on image)"
+            "title": "Bearish Gold SMT: When XAUUSD Breaks Higher but the Other Market Does Not Confirm",
+            "alt_text": "Bearish gold SMT: new high, rejection wick and comparison-market non-confirmation — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Bearish Gold SMT: When XAUUSD Breaks Higher but the Other Market Does Not Confirm",
+            "description": "The gold chart reaches a higher high before rejecting the area, while the comparison chart fails to confirm the expected move. This is the bearish counterpart to the previous study. The sequence matters: an intermarket mismatch, a rejected price level and a later structural breakdown describe different observations. Whether they add useful information depends on the instrument relationship, timeframe, execution assumptions and testing. The graphic illustrates a potential scenario rather than demonstrating how often it occurs or what it earns.",
+            "credit": "@niccofx (mark on image)",
+            "figure_cta": "Study bearish SMT, XAUUSD cases and invalidation rules in the book on Google Play Books."
           }
         ]
       },
@@ -411,11 +438,12 @@
         "pins": [
           {
             "image_url": "https://i.pinimg.com/1200x/e6/4b/2a/e64b2a3a926a7f4b6fcedc4b13c48a6b.jpg",
-            "title": "A second market, a signed-volume measure and an outstanding-contract count tell different stories.",
-            "alt_text": "SMT divergence notebook comparing BTC with altcoins and discussing CVD, open interest and liquidity confluence; external study illustration for Divergence Trading From Zero by Faramarz Kowsari.",
-            "caption": "A second market, a signed-volume measure and an outstanding-contract count tell different stories.",
-            "description": "The notebook compares BTC and altcoin swings, then adds CVD and open interest. Open interest counts outstanding derivatives contracts; because each contract has a long and a short side, a rise alone does not identify which side initiated positions. CVD depends on venue and classification. The image labels a crypto scenario hypothetical; its reported price move is not treated as verified history or a performance promise. These are separate measurable hypotheses, not a signal stack.",
-            "credit": "Original creator not identified on image"
+            "title": "Crypto SMT, CVD and Open Interest: Three Ways to Investigate a Bitcoin Move",
+            "alt_text": "Crypto SMT notebook: Bitcoin and altcoin swings, CVD, open interest and liquidity — study reference: Divergence Trading From Zero by Faramarz Kowsari.",
+            "caption": "Crypto SMT, CVD and Open Interest: Three Ways to Investigate a Bitcoin Move",
+            "description": "This notebook moves from relative price action to the order-flow and derivatives context. A fresh Bitcoin extreme that an altcoin fails to confirm raises a cross-market question; CVD measures classified signed volume; open interest counts outstanding derivatives contracts. Rising open interest alone cannot identify who is taking the initiative, because every contract has a long and a short side. Combining the measurements can support richer hypotheses if the instruments, venues and timestamps are comparable. The example's reported move is hypothetical, not verified historical performance.",
+            "credit": "Original creator not identified on image",
+            "figure_cta": "Study crypto divergence, positioning and backtesting in Divergence Trading From Zero on Google Play Books."
           }
         ]
       }
