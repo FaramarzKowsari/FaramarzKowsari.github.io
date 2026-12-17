@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T18:59:44.911295+00:00",
-  "count": 70,
+  "generated_at": "2026-12-17T18:45:23.870761+00:00",
+  "count": 71,
   "categories": {
     "Start Here & Core Technical Analysis": 10,
     "Smart Money, Liquidity & Market Structure": 17,
     "Order Flow, Volume & Market Microstructure": 8,
     "Futures & Index Trading": 4,
-    "Options & Volatility": 8,
+    "Options & Volatility": 9,
     "Scalping & Day Trading": 6,
     "Swing, Trend & Indicator Trading": 8,
     "Gold, Silver, Forex & Crypto": 3,
@@ -1080,6 +1080,33 @@
       "description": "Explore Faramarz Kowsari’s 40-chapter guide to options delta, dynamic hedging and dealer inventory. Test a hedge calculation and follow the evidence from exposure to execution.",
       "tags": [],
       "search_blob": "Delta Hedging & Dealer Flow Trading   Explore Faramarz Kowsari’s 40-chapter guide to options delta, dynamic hedging and dealer inventory. Test a hedge calculation and follow the evidence from exposure to execution. ",
+      "category": "Options & Volatility"
+    },
+    {
+      "title": "Divergence Trading From Zero",
+      "subtitle": "Divergence Trading From Zero: Mastering Momentum, Volume, Order Flow, SMT, Liquidity, and Multi-Timeframe Divergence Strategies",
+      "genre": "Trading",
+      "language": "en",
+      "google_id": "p_hAEgAAQBAJ",
+      "google_url": "https://play.google.com/store/books/details?id=p_hAEgAAQBAJ",
+      "preview_url": "https://play.google.com/books/reader?id=p_hAEgAAQBAJ&hl=en",
+      "cover": "https://books.google.com/books/content?id=p_hAEgAAQBAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "medium_url": "",
+      "source_page": "https://faramarzkowsari.github.io/books/divergence-trading-from-zero/",
+      "description": "A chart can form a new high while its momentum indicator falls. That disagreement is real; the reversal it seems to promise is not yet a fact. Divergence Trading From Zero begins with this distinction and develops a practical research method for determining when price, momentum, volume or another market fails to confirm a comparable extreme. Its 45 chapters span 286 pages, progressing from regular, hidden and equal-extreme geometry to structural context, order flow, cross-market evidence, multi-timeframe execution, automation and disciplined testing.",
+      "tags": [
+        "Regular and hidden bullish/bearish divergence",
+        "Swing confirmation and pivot geometry",
+        "Equal-extreme and sequential divergence",
+        "RSI divergence",
+        "MACD histogram and signal-line divergence",
+        "Stochastic, Williams %R and CCI",
+        "ROC, Momentum and PPO",
+        "Indicator parameters and robustness",
+        "OBV and Accumulation/Distribution",
+        "Money Flow Index (MFI)"
+      ],
+      "search_blob": "Divergence Trading From Zero Divergence Trading From Zero: Mastering Momentum, Volume, Order Flow, SMT, Liquidity, and Multi-Timeframe Divergence Strategies Trading A chart can form a new high while its momentum indicator falls. That disagreement is real; the reversal it seems to promise is not yet a fact. Divergence Trading From Zero begins with this distinction and develops a practical research method for determining when price, momentum, volume or another market fails to confirm a comparable extreme. Its 45 chapters span 286 pages, progressing from regular, hidden and equal-extreme geometry to structural context, order flow, cross-market evidence, multi-timeframe execution, automation and disciplined testing. Regular and hidden bullish/bearish divergence Swing confirmation and pivot geometry Equal-extreme and sequential divergence RSI divergence MACD histogram and signal-line divergence Stochastic, Williams %R and CCI ROC, Momentum and PPO Indicator parameters and robustness OBV and Accumulation/Distribution Money Flow Index (MFI) Volume delta and cumulative volume delta (CVD) Footprint charts, absorption and exhaustion VWAP and Volume Profile Market structure, CHoCH and liquidity sweeps Order blocks and fair value gaps (FVG) Support, resistance and trendline context ATR and volatility regime filters SMT divergence and correlated markets Gold, dollar and rates Equity breadth and indices Open interest, funding and futures basis Options and volatility non-confirmation divergence trading book MACD divergence regular bullish divergence regular bearish divergence hidden divergence CVD divergence SMT divergence liquidity sweep divergence multi-timeframe divergence",
       "category": "Options & Volatility"
     },
     {
