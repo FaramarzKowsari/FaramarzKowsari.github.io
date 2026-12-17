@@ -59879,5 +59879,71 @@
       "Geri dönüş pratikleri",
       "Mindfulness guide"
     ]
+  },
+  "divergence-trading-from-zero": {
+    "primary_query": "Divergence Trading From Zero",
+    "secondary_queries": [
+      "divergence trading book",
+      "RSI divergence trading",
+      "regular and hidden divergence",
+      "MACD divergence",
+      "CVD divergence",
+      "SMT divergence",
+      "multi-timeframe divergence trading"
+    ],
+    "long_tail_queries": [
+      "Divergence Trading From Zero by Faramarz Kowsari",
+      "how to identify regular and hidden divergence",
+      "how to backtest divergence without look-ahead bias",
+      "non-repainting divergence detector with Pine Script and Python"
+    ],
+    "entities": [
+      "Regular and hidden bullish/bearish divergence",
+      "Swing confirmation and pivot geometry",
+      "Equal-extreme and sequential divergence",
+      "RSI divergence",
+      "MACD histogram and signal-line divergence",
+      "Stochastic, Williams %R and CCI",
+      "ROC, Momentum and PPO",
+      "Indicator parameters and robustness",
+      "OBV and Accumulation/Distribution",
+      "Money Flow Index (MFI)",
+      "Volume delta and cumulative volume delta (CVD)",
+      "Footprint charts, absorption and exhaustion",
+      "VWAP and Volume Profile",
+      "Market structure, CHoCH and liquidity sweeps",
+      "Order blocks and fair value gaps (FVG)",
+      "Support, resistance and trendline context",
+      "ATR and volatility regime filters",
+      "SMT divergence and correlated markets",
+      "Gold, dollar and rates",
+      "Equity breadth and indices"
+    ],
+    "cluster": "trading-markets",
+    "cluster_label": "Trading & Financial Markets",
+    "localized": {
+      "en": {
+        "primary_query": "Divergence Trading From Zero",
+        "secondary_queries": [
+          "divergence trading book",
+          "RSI MACD and CVD divergence",
+          "SMT divergence strategy",
+          "multi-timeframe divergence"
+        ],
+        "long_tail_queries": [
+          "Divergence Trading From Zero by Faramarz Kowsari",
+          "how to test divergence with causal pivots",
+          "Pine Script and Python divergence detector"
+        ],
+        "category_phrase": "trading and financial markets"
+      }
+    },
+    "related_slugs": [
+      "market-structure-trading",
+      "multi-timeframe-analysis",
+      "cvd-trading",
+      "footprint-charts",
+      "liquidity-sweep"
+    ]
   }
 }

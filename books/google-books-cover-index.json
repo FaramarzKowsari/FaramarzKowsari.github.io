@@ -883,5 +883,10 @@
     "url": "https://books.google.com/books/content?id=zpwMEgAAQBAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
     "variant": "catalog",
     "source": "catalog_google_books"
+  },
+  "p_hAEgAAQBAJ": {
+    "url": "https://books.google.com/books/content?id=p_hAEgAAQBAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+    "variant": "catalog",
+    "source": "catalog_google_books"
   }
 }
