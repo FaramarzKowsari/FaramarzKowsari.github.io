@@ -39,3 +39,15 @@
   document.addEventListener('click', recordLink, true);
   document.addEventListener('auxclick', recordLink, true);
 })();
+
+// Site-wide Pinterest Save integration (independent of GA4).
+(() => {
+  if (!location.pathname.startsWith('/books/') ||
+      /^\/books\/privacy-policy(?:\/|$)/.test(location.pathname) ||
+      window.booksPinterestSaveLoaded ||
+      document.querySelector('script[src="/books/pinterest-save.js"]')) return;
+  const script = document.createElement('script');
+  script.src = '/books/pinterest-save.js';
+  script.async = true;
+  document.head.appendChild(script);
+})();
