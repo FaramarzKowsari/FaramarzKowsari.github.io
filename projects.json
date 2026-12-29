@@ -1,5 +1,32 @@
 [
   {
+    "name": "faramarz-kowsari-verified-bibliography",
+    "description": "Verified English bibliography of Faramarz Kowsari’s Persian-language published works, with ISBNs and official National Library of Iran records.",
+    "language": "",
+    "topics": [
+      "author-portfolio",
+      "authorship",
+      "bibliography",
+      "digital-archive",
+      "faramarz-kowsari",
+      "hamid-kowsari",
+      "iranian-authors",
+      "isbn",
+      "knowledge-preservation",
+      "national-library",
+      "open-access-book",
+      "persian-books",
+      "publishing"
+    ],
+    "archived": false,
+    "fork": false,
+    "has_pages": false,
+    "homepage": "https://www.linkedin.com/in/faramarzkowsari/",
+    "html_url": "https://github.com/FaramarzKowsari/faramarz-kowsari-verified-bibliography",
+    "stargazers_count": 0,
+    "pushed_at": "2026-07-19T01:54:49Z"
+  },
+  {
     "name": "gemini-youtube-dubber",
     "description": "AI-powered YouTube and video dubbing into Persian and other languages using Google Gemini, Smart Chunk TTS and FFmpeg.",
     "language": "Python",
@@ -43,7 +70,7 @@
     "homepage": "https://faramarzkowsari.github.io/seismicshield-rl/",
     "html_url": "https://github.com/FaramarzKowsari/seismicshield-rl",
     "stargazers_count": 0,
-    "pushed_at": "2026-08-28T12:58:54Z"
+    "pushed_at": "2026-12-29T02:08:59Z"
   },
   {
     "name": "turkiye-grid-foundation-model",
@@ -226,34 +253,6 @@
     "html_url": "https://github.com/FaramarzKowsari/turkiye-seismic-intelligence-resilience-platform",
     "stargazers_count": 0,
     "pushed_at": "2026-09-01T00:57:53Z"
-  },
-  {
-    "name": "faramarz-kowsari-verified-bibliography",
-    "description": "Verified English bibliography of Faramarz Kowsari’s Persian-language published works, with ISBNs and official National Library of Iran records.",
-    "language": "",
-    "topics": [
-      "author-portfolio",
-      "authorship",
-      "bibliography",
-      "digital-archive",
-      "faramarz-kowsari",
-      "hamid-kowsari",
-      "iranian-authors",
-      "isbn",
-      "kimia-kowsari",
-      "knowledge-preservation",
-      "national-library",
-      "open-access-book",
-      "persian-books",
-      "publishing"
-    ],
-    "archived": false,
-    "fork": false,
-    "has_pages": false,
-    "homepage": "https://www.linkedin.com/in/faramarzkowsari/",
-    "html_url": "https://github.com/FaramarzKowsari/faramarz-kowsari-verified-bibliography",
-    "stargazers_count": 1,
-    "pushed_at": "2026-07-19T01:54:49Z"
   },
   {
     "name": "suya-nakis",
