@@ -21,7 +21,7 @@
 - Instagram: https://www.instagram.com/faramarzkowsari/
 - Zenodo project DOI: https://doi.org/10.5281/zenodo.23046366
 
-## Books (179)
+## Books (198)
 
 ## Divergence Trading From Zero
 
@@ -4408,8 +4408,241 @@ What readers learn:
 
 Audience: Deneyimli profesyoneller, emekliler, kariyer değiştirenler, danışmanlar, yöneticiler, eğitmenler ve 50 yaş üstünde yılların deneyimini yapay zekâ araçlarıyla gerçekçi ve kanıta dayalı bir ikinci gelir sistemine dönüştürmek isteyen okurlar için.
 
+### HQC: Hamming Quasi-Cyclic From Zero
+
+- Canonical page: https://faramarzkowsari.github.io/books/hqc-hamming-quasi-cyclic-from-zero/
+- Language: English
+- Category: Cryptography
+- Google Books: https://play.google.com/store/books/details?id=GplBEgAAQBAJ
+
+Explore HQC from coding theory and binary polynomial arithmetic to key encapsulation, Python and C laboratories, security evaluation and post-quantum migration. 42 chapters and 200 course slides.
+
+### Grok Bot Trading
+
+- Canonical page: https://faramarzkowsari.github.io/books/grok-bot-trading/
+- Language: English
+- Category: Books
+- Subtitle: A Trader’s Hands-On Guide to Market Research, Trade Planning, and Paper Trading with Grok Bot
+- Google Books: https://play.google.com/store/books/details?id=S6s3EgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=S6s3EgAAQBAJ&hl=en
+
+Use Grok Bot for market research, conditional alerts and paper trading. Explore Faramarz Kowsari’s 20-chapter guide, worked cases and ten-session practicum.
+
+### Delta Hedging & Dealer Flow Trading
+
+- Canonical page: https://faramarzkowsari.github.io/books/delta-hedging-and-dealer-flow-trading/
+- Language: English
+- Category: Books
+- Subtitle: Understanding Options Delta Exposure, Dynamic Hedging, Dealer Positioning, and Intraday Price Pressure
+- Google Books: https://play.google.com/store/books/details?id=zZQ3EgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=zZQ3EgAAQBAJ&hl=en
+
+Explore Faramarz Kowsari’s 40-chapter guide to options delta, dynamic hedging and dealer inventory. Test a hedge calculation and follow the evidence from exposure to execution.
+
+### ALPHA GENERATION TRADING
+
+- Canonical page: https://faramarzkowsari.github.io/books/alpha-generation-trading/
+- Language: English
+- Category: Quantitative Finance & Algorithmic Trading
+- Google Books: https://play.google.com/store/books/details?id=lHEwEgAAQBAJ
+
+A 38-chapter research guide to alpha generation, factor attribution, point-in-time datasets, quantitative signal engineering, statistical validation, walk-forward backtesting, trading costs, portfolio construction and three reproducible research laboratories.
+
+### THE ACTION-BASED MILLIONAIRE MINDSET
+
+- Canonical page: https://faramarzkowsari.github.io/books/the-action-based-millionaire-mindset/
+- Language: English
+- Category: Wealth Mindset, Habits & Decision-Making
+- Google Books: https://play.google.com/store/books/details?id=Bw0sEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=Bw0sEgAAQBAJ&hl=en
+
+Turn millionaire mindset ideas into small, ethical real-world experiments. Explore 20 chapters on wealth habits, customer evidence, decisions and a 90-day plan.
+
+### THINK RICH, THINK INDEPENDENT
+
+- Canonical page: https://faramarzkowsari.github.io/books/think-rich-think-independent/
+- Language: English
+- Category: Critical Thinking
+- Google Books: https://play.google.com/store/books/details?id=0CcsEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=0CcsEgAAQBAJ&hl=en
+
+Learn to question groupthink without reflexive contrarianism. Explore 20 chapters on evidence, incentives, dissent and independent judgment by Faramarz Kowsari.
+
+### THINK LIKE THE WEALTHY
+
+- Canonical page: https://faramarzkowsari.github.io/books/think-like-the-wealthy/
+- Language: English
+- Category: Financial Psychology & Wealth Mindset
+- Google Books: https://play.google.com/store/books/details?id=7wwsEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=7wwsEgAAQBAJ&hl=en
+
+Explore 20 powerful wealth mindset questions for clearer spending, work and opportunity decisions. Includes practical case studies, a field guide and 30-day practice.
+
+### THE COST OF LOOKING RICH
+
+- Canonical page: https://faramarzkowsari.github.io/books/the-cost-of-looking-rich/
+- Language: English
+- Category: Books
+- Google Books: https://play.google.com/store/books/details?id=CFgrEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=CFgrEgAAQBAJ&hl=en
+
+Explore Faramarz Kowsari's 20-chapter book on status spending, lifestyle inflation, consumer psychology and the freedom to choose beyond appearances.
+
+### BEYOND PROMPT ENGINEERING
+
+- Canonical page: https://faramarzkowsari.github.io/books/beyond-prompt-engineering/
+- Language: English
+- Category: Artificial Intelligence
+- Google Books: https://play.google.com/store/books/details?id=Az8sEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=Az8sEgAAQBAJ&hl=en
+
+Beyond Prompt Engineering by Faramarz Kowsari teaches 36 practical ways to work with AI: reverse prompting, source verification, critical review, authentic writing, and reusable workflows.
+
+### VANNA & CHARM EXPOSURE TRADING
+
+- Canonical page: https://faramarzkowsari.github.io/books/vanna-charm-exposure-trading/
+- Language: English
+- Category: Options trading
+- Google Books: https://play.google.com/store/books/details?id=YMksEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=YMksEgAAQBAJ&hl=en
+
+Vanna & Charm Exposure Trading by Faramarz Kowsari: 26 chapters covering VEX and CEX, IV shocks, volatility skew, OPEX, 0DTE, Gamma, dealer hedging models, Python and backtesting.
+
+### Candle Sequence Intelligence
+
+- Canonical page: https://faramarzkowsari.github.io/books/candle-sequence-intelligence/
+- Language: English
+- Category: Trading
+- Google Books: https://play.google.com/store/books/details?id=wOoqEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=wOoqEgAAQBAJ&hl=en
+
+Learn multi-candle price action, momentum, wick pressure, exhaustion, breakouts, six trading models and evidence-based testing with Python and Pine Script.
+
+### THE COMPLETE VISUAL ATLAS OF DOG BODY LANGUAGE
+
+- Canonical page: https://faramarzkowsari.github.io/books/the-complete-visual-atlas-of-dog-body-language/
+- Language: English
+- Category: Canine Communication & Animal Behaviour
+- Google Books: https://play.google.com/store/books/details?id=T4QpEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=T4QpEgAAQBAJ&hl=en
+
+An evidence-aware guide to dog body language: canine facial expressions, ears, eyes, tail posture, movement, vocalisations, scent, social communication, stress, play and bite-risk awareness.
+
+### NASDAQ FUTURES SCALPING MASTERY
+
+- Canonical page: https://faramarzkowsari.github.io/books/nasdaq-futures-scalping-mastery/
+- Language: English
+- Category: Nasdaq-100 Futures · Scalping & Day Trading
+- Google Books: https://play.google.com/store/books/details?id=aYMpEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=aYMpEgAAQBAJ&hl=en
+
+Nasdaq futures scalping guide for NQ and MNQ: New York market opens, opening range, footprint, CVD, VWAP, order flow, liquidity sweeps, 10 setups, realistic fills, costs and risk.
+
+### TRADING SYSTEMS THAT SURVIVE FAILURE
+
+- Canonical page: https://faramarzkowsari.github.io/books/trading-systems-that-survive-failure/
+- Language: English
+- Category: Trading Infrastructure · Event-Driven Engineering
+- Google Books: https://play.google.com/store/books/details?id=7XYpEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=7XYpEgAAQBAJ&hl=en
+
+Explore Faramarz Kowsari's 50-chapter engineering guide to event-driven trading systems, reliable OMS/EMS, FIX, risk reservations, idempotency, reconciliation, failover and deterministic recovery.
+
+### GOLD FUTURES: BEYOND PRICE ACTION
+
+- Canonical page: https://faramarzkowsari.github.io/books/gold-futures-beyond-price-action/
+- Language: English
+- Category: Finance
+- Google Books: https://play.google.com/store/books/details?id=A28pEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=A28pEgAAQBAJ&hl=en
+
+A specialist guide to COMEX GC and MGC gold futures: order-book liquidity, MBO/MBP data, footprint and delta, market replay, realistic fills and disciplined execution.
+
+### FUTURES TRADING FROM ZERO
+
+- Canonical page: https://faramarzkowsari.github.io/books/futures-trading-from-zero/
+- Language: English
+- Category: Trading & Financial Markets
+- Google Books: https://play.google.com/store/books/details?id=C_skEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=C_skEgAAQBAJ&hl=en
+
+A practical futures-trading reference built as seventy lessons, moving from contract mechanics and exchange structure through margin, fair value, expiration, price action, auction context, VWAP, volume profile, Level 2, DOM, Time & Sales, footprint, delta, execution, risk management, reproducible backtesting and professional trading practice.
+
+### ICHIMOKU CLOUD TRADING FROM ZERO
+
+- Canonical page: https://faramarzkowsari.github.io/books/ichimoku-cloud-trading-from-zero/
+- Language: English
+- Category: Trading & Technical Analysis
+- Google Books: https://play.google.com/store/books/details?id=qmUlEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=qmUlEgAAQBAJ&hl=en
+
+A beginner-to-advanced visual guide to Ichimoku Kinko Hyo that separates observable chart data, interpretation and executable trading decisions. The book covers chart foundations, Tenkan-sen, Kijun-sen, Senkou Span A and B, Chikou Span, Kumo regimes, crosses, breakouts, false breakouts, Kijun pullbacks, flat levels, twists, multi-timeframe analysis, risk, market-specific applications, Hosoda time and wave concepts, price objectives, Pine Script v6, backtesting, walk-forward analysis, trading costs and a twenty-chart decision lab.
+
+### MACHINE LEARNING NOTES
+
+- Canonical page: https://faramarzkowsari.github.io/books/machine-learning-notes/
+- Language: English
+- Category: Machine Learning
+- Google Books: https://play.google.com/store/books/details?id=hn8mEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=hn8mEgAAQBAJ&hl=en
+
+A complete two-volume collection of 128 illustrated, handwritten-style study pages tracing machine learning from fundamental concepts, classical algorithms and model evaluation to deep learning, transformers, generative models, MLOps and responsible AI.
+
+### NONCHALANT MONEY
+
+- Canonical page: https://faramarzkowsari.github.io/books/nonchalant-money/
+- Language: English
+- Category: Personal Finance & Psychology
+- Google Books: https://play.google.com/store/books/details?id=Rm0kEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=Rm0kEgAAQBAJ&hl=en
+
+A practical, research-conscious guide to disciplined wealth creation without financial self-captivity. The book connects earning power, cash-flow systems, debt, emergency reserves, investing, risk, relationships, status pressure, and financial psychology with the larger goal of building a life in which money is managed competently without occupying the entire mind.
+
 ## Discovery policy
 
 - Canonical HTML pages, robots.txt and XML sitemaps are authoritative.
 - This file is an additional convenience surface for systems that consume plain-text discovery indexes.
 - Crawlers with published user-agent tokens are explicitly allowed in robots.txt where useful; other standards-compliant crawlers are covered by the general User-agent: * Allow: / policy.
+
+<!-- public-project-index:start -->
+## Public research and software projects
+
+Project summaries and source repositories; use each canonical project page and its release/citation metadata for project-specific claims.
+
+- [a-CNN-for-Handwritten-Character-Classification](https://github.com/FaramarzKowsari/a-CNN-for-Handwritten-Character-Classification) — Implementing Convolutional Neural Networks to Achieve Accurate Handwritten Character Classification in a Step-by-Step Jupyter Notebook
+- [Agentic-Symphony-Interactive](https://faramarzkowsari.github.io/Agentic-Symphony-Interactive/) — An interactive tri-lingual digital book orchestrating the future of Strategic AI and Autonomous Agents. (English / Türkçe / فارسی) ([source repository](https://github.com/FaramarzKowsari/Agentic-Symphony-Interactive))
+- [agentmesh-gateway](https://faramarzkowsari.github.io/agentmesh-gateway/) — Protocol-aware AI model & agent gateway with feasibility-first routing, failover, OpenAI/Anthropic/Responses compatibility, deterministic simulation, adaptive routing research, and reproducible cost/latency evidence. ([source repository](https://github.com/FaramarzKowsari/agentmesh-gateway))
+- [ai-api-playbook](https://faramarzkowsari.github.io/ai-api-playbook/) — Companion source code for AI APIs in Practice, a visual engineering book on multimodal AI, agents, RAG, evaluation, governance, and production-ready products. Book DOI: 10.5281/zenodo.21431944 · Software DOI: 10.5281/zenodo.21419466 ([source repository](https://github.com/FaramarzKowsari/ai-api-playbook))
+- [automl-reproducibility-hub](https://faramarzkowsari.github.io/automl-reproducibility-hub/) — Description: A browser-first AutoML laboratory for reproducible machine learning experiments using TypeScript, Pyodide, and DuckDB-WASM. ([source repository](https://github.com/FaramarzKowsari/automl-reproducibility-hub))
+- [Bosluktaki-Hassasiyet-Interactive](https://faramarzkowsari.github.io/Bosluktaki-Hassasiyet-Interactive/) — HocaMurad ile 30 Saat: Dijital Dönüşüm, Disiplin ve Turkuaz Çağı Mimarisi için İnteraktif Bir Rehber. Silicon Dervish felsefesiyle dayanıklılık ve hassasiyet mühendisliği. +4 ([source repository](https://github.com/FaramarzKowsari/Bosluktaki-Hassasiyet-Interactive))
+- [computational-pathology-ai-lab](https://faramarzkowsari.github.io/computational-pathology-ai-lab/) — Production-oriented Computational Pathology platform for cancer detection, medical AI research, explainable deep learning, whole-slide imaging, foundation models, and reproducible MLOps. ([source repository](https://github.com/FaramarzKowsari/computational-pathology-ai-lab))
+- [crisis-signal-ai](https://faramarzkowsari.github.io/crisis-signal-ai/) — Trustworthy multilingual and multimodal AI for crisis intelligence, uncertainty-aware disaster classification, human review, reproducible research and production-grade MLOps. ([source repository](https://github.com/FaramarzKowsari/crisis-signal-ai))
+- [daneshyar-educational-content-engine](https://faramarzkowsari.github.io/daneshyar-educational-content-engine/) — A grounded AI educational content engine that transforms university PDF textbooks into interactive learning assets. ([source repository](https://github.com/FaramarzKowsari/daneshyar-educational-content-engine))
+- [faramarz-kowsari-metaverse-book](https://faramarzkowsari.github.io/faramarz-kowsari-metaverse-book/) — Interactive multilingual digital book exploring the future of Metaverse, AI, BCI, and 6G. Author: Faramarz Kowsari. Available in English, Turkish, and Persian. ([source repository](https://github.com/FaramarzKowsari/faramarz-kowsari-metaverse-book))
+- [faramarz-kowsari-verified-bibliography](https://github.com/FaramarzKowsari/faramarz-kowsari-verified-bibliography) — Verified English bibliography of Faramarz Kowsari’s Persian-language published works, with ISBNs and official National Library of Iran records.
+- [FaramarzKowsari](https://github.com/FaramarzKowsari/FaramarzKowsari) — Official profile of Faramarz Kowsari — Author, Software Engineer & AI Researcher. Documenting publications, AI projects, digital works, and verified profiles.
+- [free-digital-products-guide-2026](https://faramarzkowsari.github.io/free-digital-products-guide-2026/) — Free guide landing page with 50 digital product ideas for 2026 and real Gumroad case studies. ([source repository](https://github.com/FaramarzKowsari/free-digital-products-guide-2026))
+- [GAN-Monet-Colorado-Assignment](https://github.com/FaramarzKowsari/GAN-Monet-Colorado-Assignment) — This repository is part of the Deep Learning course at the University of Colorado Boulder. It includes the implementation of a CycleGAN model for unpaired image-to-image translation between Monet paintings and real photos, following the Kaggle competition guidelines.
+- [gemini-youtube-dubber](https://faramarzkowsari.github.io/gemini-youtube-dubber/) — AI-powered YouTube and video dubbing into Persian and other languages using Google Gemini, Smart Chunk TTS and FFmpeg. ([source repository](https://github.com/FaramarzKowsari/gemini-youtube-dubber))
+- [geo-business-intelligence-studio](https://faramarzkowsari.github.io/geo-business-intelligence-studio/) ([source repository](https://github.com/FaramarzKowsari/geo-business-intelligence-studio))
+- [heatsafe-climate-air-quality-lab](https://faramarzkowsari.github.io/heatsafe-climate-air-quality-lab/) — Open-source environmental intelligence and AI research for extreme heat, PM2.5, air quality, wildfire smoke, urban climate, forecasting, uncertainty, and resilient homes. ([source repository](https://github.com/FaramarzKowsari/heatsafe-climate-air-quality-lab))
+- [HocaMorad](https://faramarzkowsari.github.io/HocaMorad/) ([source repository](https://github.com/FaramarzKowsari/HocaMorad))
+- [ielts-toefl-istanbul-method](https://faramarzkowsari.github.io/ielts-toefl-istanbul-method/) — An interactive React landing page for the IELTS & TOEFL prep book "The Istanbul Method", featuring native Text-to-Speech chapter previews. ([source repository](https://github.com/FaramarzKowsari/ielts-toefl-istanbul-method))
+- [istanbul-bread-heritage-interactive-digital-book](https://faramarzkowsari.github.io/istanbul-bread-heritage-interactive-digital-book/) — Interactive trilingual digital book preserving Istanbul's bread heritage with English & Turkish audio narration, built with modern web technologies. ([source repository](https://github.com/FaramarzKowsari/istanbul-bread-heritage-interactive-digital-book))
+- [istanbul-graphtraffic-ai](https://faramarzkowsari.github.io/istanbul-graphtraffic-ai/) — Dynamic, uncertainty-aware spatiotemporal graph learning for multi-horizon traffic forecasting in Istanbul. ([source repository](https://github.com/FaramarzKowsari/istanbul-graphtraffic-ai))
+- [minas-turkish-picture-books](https://faramarzkowsari.github.io/minas-turkish-picture-books/) ([source repository](https://github.com/FaramarzKowsari/minas-turkish-picture-books))
+- [nyc-yellow-taxi-data-cleaning](https://github.com/FaramarzKowsari/nyc-yellow-taxi-data-cleaning) — Reproducible NYC Yellow Taxi data-cleaning pipelines using Pandas, PyJanitor, Polars, and DuckDB, with automated tests, SQL validation, audit trails, and a permanent Zenodo DOI.
+- [Quantum-Psychology-Intro](https://faramarzkowsari.github.io/Quantum-Psychology-Intro/) — "An Introduction to Quantum Psychology: Official Digital Edition. A tri-lingual (EN, TR, FA) interactive platform bridging quantum mechanics and clinical psychotherapy, featuring 28 unique case studies and audio narration." ([source repository](https://github.com/FaramarzKowsari/Quantum-Psychology-Intro))
+- [right-man-selection-guide-fa](https://faramarzkowsari.github.io/right-man-selection-guide-fa/) ([source repository](https://github.com/FaramarzKowsari/right-man-selection-guide-fa))
+- [seismicshield-rl](https://faramarzkowsari.github.io/seismicshield-rl/) — Preregistered, reproducible research infrastructure for RL/MARL and multi-objective seismic friction-damper co-design under earthquake and structural uncertainty, with OpenSeesPy. ([source repository](https://github.com/FaramarzKowsari/seismicshield-rl))
+- [skills-github-pages](https://github.com/FaramarzKowsari/skills-github-pages) — My clone repository
+- [sql-visual-optimizer](https://faramarzkowsari.github.io/sql-visual-optimizer/) — An interactive SQL query planning, cost analysis, indexing, and performance education laboratory. ([source repository](https://github.com/FaramarzKowsari/sql-visual-optimizer))
+- [suya-nakis](https://faramarzkowsari.github.io/suya-nakis/) — Interactive digital Ebru studio inspired by Turkish marbling, featuring 300-vertex procedural forms, stylus and comb tools, a narrated 100-phase demo, and PNG export. ([source repository](https://github.com/FaramarzKowsari/suya-nakis))
+- [turkey-neobank-ecosystem](https://faramarzkowsari.github.io/turkey-neobank-ecosystem/) — The ultimate Neobanking simulator & digital book for the Turkish market. Explore digital transformation through a professional React-based interactive experience. ([source repository](https://github.com/FaramarzKowsari/turkey-neobank-ecosystem))
+- [Turkish-Language-Architect](https://faramarzkowsari.github.io/Turkish-Language-Architect/) — Interactive framework for learning Turkish through Structural Linguistics and Language Engineering. ([source repository](https://github.com/FaramarzKowsari/Turkish-Language-Architect))
+- [turkish-way-of-business](https://faramarzkowsari.github.io/turkish-way-of-business/) ([source repository](https://github.com/FaramarzKowsari/turkish-way-of-business))
+- [turkiye-disaster-intelligence-digital-twin](https://faramarzkowsari.github.io/turkiye-disaster-intelligence-digital-twin/) — Reproducible disaster-response digital twin for Türkiye using AFAD/OSM data, graph optimization, coupled Monte Carlo simulation and bootstrap reliability-boundary inference. DOI: 10.5281/zenodo.21903850 ([source repository](https://github.com/FaramarzKowsari/turkiye-disaster-intelligence-digital-twin))
+- [turkiye-energy-intelligence-platform](https://faramarzkowsari.github.io/turkiye-energy-intelligence-platform/) — Open-source electricity analytics, forecasting, anomaly detection and BI-ready exports for Türkiye, with an interactive Streamlit dashboard. ([source repository](https://github.com/FaramarzKowsari/turkiye-energy-intelligence-platform))
+- [turkiye-grid-foundation-model](https://faramarzkowsari.github.io/turkiye-grid-foundation-model/) — A reproducible multi-task foundation model for Türkiye's electricity grid using public EPİAŞ data, forecasting load, generation, renewables and market dynamics with calibrated uncertainty. ([source repository](https://github.com/FaramarzKowsari/turkiye-grid-foundation-model))
+- [turkiye-seismic-intelligence-resilience-platform](https://faramarzkowsari.github.io/turkiye-seismic-intelligence-resilience-platform/) — Open-source earthquake analytics, live USGS reporting, Sentinel-1 deformation monitoring and urban exposure intelligence for Türkiye. ([source repository](https://github.com/FaramarzKowsari/turkiye-seismic-intelligence-resilience-platform))
+<!-- public-project-index:end -->

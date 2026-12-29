@@ -12,13 +12,8 @@ on:
       - "books/index.html"
       - "books/*/index.html"
       - "scripts/update_project_index.py"
-      - "scripts/build_ai_discovery.py"
-      - "scripts/ai_visibility_hardening.py"
-      - "scripts/image_seo_books.py"
+      - "scripts/sync_discovery_indexes.py"
       - "scripts/seo_sitemaps.py"
-      - "scripts/seo_root.py"
-      - "scripts/wcag_root.py"
-      - "scripts/brand_social_preview.py"
       - ".github/workflows/update-project-index.yml"
   schedule:
     - cron: "*/15 * * * *"
@@ -46,20 +41,16 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Generate repository index, AI discovery, localized book pages, SEO and accessibility hardening
+      - name: Refresh repository index, sitemap and existing discovery surfaces
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PYTHONDONTWRITEBYTECODE: '1'
         run: |
+          # The dedicated book-build workflow owns book content and localization.
+          # This scheduled job must never regenerate individual book landing pages.
           python scripts/update_project_index.py
-          python scripts/build_ai_discovery.py
-          python scripts/ai_visibility_hardening.py
-          python scripts/build_russian_book_pages.py
-          python scripts/build_turkish_book_pages.py
-          python scripts/image_seo_books.py
           python scripts/seo_sitemaps.py
-          python scripts/seo_root.py
-          python scripts/wcag_root.py
-          python scripts/brand_social_preview.py --root-only
+          python scripts/sync_discovery_indexes.py
 
       - name: Commit changes if needed
         shell: bash
@@ -67,14 +58,16 @@ jobs:
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- projects.json sitemap.xml sitemap-index.xml books/sitemap.xml books/image-sitemap.xml books/sitemap-ru.xml books/sitemap-tr.xml index.html app.js books/index.html books/*/index.html books/*/ru/index.html books/ru/index.html books/*/tr/index.html books/tr/index.html llms.txt llms-full.txt books/catalog.json books/all-books/index.html
+          git add -- projects.json sitemap.xml sitemap-index.xml books/sitemap.xml books/image-sitemap.xml books/sitemap-topics.xml books/sitemap-cover-gallery.xml books/index.html books/catalog.json books/all-books/index.html llms.txt llms-full.txt
+          # Detect unexpected tracked changes instead of publishing a partial regeneration.
+          git diff --exit-code
 
           if git diff --cached --quiet; then
-            echo "No project-index, AI-discovery, localized-page, SEO or accessibility changes."
+            echo "No project-index or discovery changes."
             exit 0
           fi
 
-          git commit -m "chore: refresh project hub, AI discovery, localized book pages, SEO and accessibility"
+          git commit -m "chore: refresh project hub and reconciled discovery indexes"
 
           for attempt in 1 2 3 4; do
             git fetch origin main

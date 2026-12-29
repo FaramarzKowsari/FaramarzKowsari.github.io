@@ -43,7 +43,7 @@ def fetch_repositories():
 
     return [
         repo for repo in repos
-        if not repo.get("fork") and repo.get("name") != ROOT_REPO
+        if not repo.get("fork") and not repo.get("private") and repo.get("visibility", "public") == "public" and repo.get("name") != ROOT_REPO
     ]
 
 
