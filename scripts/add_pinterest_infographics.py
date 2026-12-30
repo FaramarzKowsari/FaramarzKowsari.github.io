@@ -317,7 +317,12 @@ def main():
             errors.append(f"{slug}: rendered visual section contains an outbound Pinterest link")
             continue
 
-        expected_links = len(pins) + len(articles) if articles else len(pins) * 2  # each image + each article action (legacy: each figure action)
+        # Grouped figures may have an optional reading link as well as their image link.
+        # Count only the CTAs actually rendered, plus one action per article.
+        expected_links = (
+            len(pins) + len(articles) + sum(bool(pin.get("figure_cta")) for pin in pins)
+            if articles else len(pins) * 2
+        )
         actual_links = block.count(f'href="{esc(google_url)}"')
         if actual_links != expected_links:
             errors.append(
