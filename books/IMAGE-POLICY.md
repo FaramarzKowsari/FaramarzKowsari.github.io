@@ -1,0 +1,3 @@
+# Book image hosting policy
+
+All book pages must keep images off the GitHub repository. The official book-cover image is referenced directly from the matching Google Books volume, using its Google Books ID. Book illustrations, promotional graphics and other educational images may be displayed only through author-provided, approved Medium or Pinterest URLs; do not download them to the repository, copy them into assets, proxy them from GitHub, or inline base64 image bytes. Retain meaningful alt text, lazy loading for non-hero images, and the correct book purchase destination. When the author has not yet supplied approved illustrations, publish the page without an illustration gallery. Existing unrelated assets are not removed by this policy update.

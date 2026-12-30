@@ -276,6 +276,10 @@ for slug in sorted(ready):
     path = BOOKS / slug / "index.html"
     if not path.exists():
         continue
+    # Explicitly preserve custom editorial landing pages on future gallery/catalog rebuilds.
+    if book.get("preserve_editorial_page"):
+        preserved += 1
+        continue
     if slug in {A1_SLUG, A2_SLUG}:
         preserved += int(sanitize_custom_page(path))
         continue

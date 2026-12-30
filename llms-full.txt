@@ -21,7 +21,29 @@
 - Instagram: https://www.instagram.com/faramarzkowsari/
 - Zenodo project DOI: https://doi.org/10.5281/zenodo.23046366
 
-## Books (198)
+## Books (199)
+
+## Institutional Gold Markets From Zero
+
+- Canonical page: https://faramarzkowsari.github.io/books/institutional-gold-markets-from-zero/
+- Language: English
+- Category: Trading
+- Subtitle: Bullion Banking, Gold Financing, Global Price Discovery, Arbitrage, Derivatives, Market Microstructure and the Economics of Precious Metals
+- Google Books: https://play.google.com/store/books/details?id=HGBIEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=HGBIEgAAQBAJ&hl=en
+- Pages: 270
+- Chapters: 50
+
+A gold chart tells you what was quoted or traded. It cannot tell you who owns the underlying metal, how it was financed, what can be delivered, or which institution is carrying the risk. Institutional Gold Markets From Zero opens that hidden layer and connects physical bullion, XAUUSD, futures, options, OTC contracts, ETFs and central bank holdings in one coherent learning path.
+
+Across 270 pages and 50 chapters, Faramarz Kowsari proceeds from ownership and custody to bullion banking, London OTC markets, mining and refining, forward pricing, gold leasing, swaps, COMEX derivatives and institutional arbitrage. The reader follows metal, cash and risk through the same transaction rather than treating gold as a single uniform price.
+
+The later chapters move into producer hedging, funding liquidity, basis risk, VaR, Expected Shortfall, central bank reserves, macroeconomic relationships, data science, Python and AI. Hypothetical numerical examples, illustrations, applied exercises and integrated cases support the transition from beginner to a more evidence-conscious market analyst. The book distinguishes an observed spread from an executable opportunity and a model from a reliable forecast.
+
+For gold traders accustomed to charts, this is a complementary education in the economics beneath price action. For finance students and market researchers, it is a structured starting point for understanding the instruments, institutions, conventions and constraints that shape the precious metals market.
+
+Topics: Institutional gold markets; Bullion banking; Physical bullion; London OTC gold market; Gold price discovery; Allocated and unallocated gold; Gold financing; Gold leasing and swaps; Forward pricing and cost of carry; COMEX gold futures; Gold options and volatility; Gold market basis; Exchange for Physical (EFP); Cross-location arbitrage; Hedging and basis risk; Central bank reserves; Gold ETFs; Real yields and US dollar; COT positioning; Quantitative gold market research; Python and AI for gold research; Liquidity and market microstructure.
+
 
 ## Divergence Trading From Zero
 

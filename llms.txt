@@ -23,7 +23,9 @@
 - Use catalog.json for structured discovery and the all-books text index for a crawlable human-readable overview.
 - The repository/site DOI identifies the evolving website and books-library project; it is not a DOI for every individual book.
 
-## Books (198)
+## Books (199)
+
+- [Institutional Gold Markets From Zero](https://faramarzkowsari.github.io/books/institutional-gold-markets-from-zero/) — English; Trading. Learn the institutional gold market in 50 chapters: bullion banking, XAUUSD, COMEX futures, gold financing, forward curves, arbitrage, hedging and AI research. Primary search concept: Institutional Gold Markets From Zero. Related search concepts: bullion banking; gold financing; COMEX gold futures; gold arbitrage and basis risk; quantitative gold market research.
 
 - [Divergence Trading From Zero](https://faramarzkowsari.github.io/books/divergence-trading-from-zero/) — English; Trading. Divergence Trading From Zero by Faramarz Kowsari: 45 chapters, 30 strategy models, RSI, MACD, CVD, SMT, liquidity, Pine Script, Python and causal backtesting. Primary search concept: Divergence Trading From Zero. Related search concepts: RSI divergence; MACD divergence; CVD divergence; SMT divergence; Python divergence detector.
 - [0DTE Options: Trading the Same-Day Market](https://faramarzkowsari.github.io/books/0dte-options/) — English; Trading. A practical 0DTE options guide covering same-day option mechanics, Greeks, structures, market context, execution, risk, evidence, behavior and reusable session tools. Primary search concept: 0DTE Options: Trading the Same-Day Market. Related search concepts: 0DTE Options: Trading the Same-Day Market book; A Practical Guide to Same-Day Options, Greeks, Market Structure, Execution, Risk Control, and High-Speed Decision-Making; Trading; 0DTE options; Same-day expiration.
