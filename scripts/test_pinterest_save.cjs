@@ -117,3 +117,29 @@ for (const [slug, entries] of Object.entries(registry)) {
 console.log(`PASS: ${mappingCount} registry mappings exist on their actual book pages and call repin with the exact string IDs.`);
 
 console.log('PASS: original IDs, size variants, scope, purchase links, fallbacks, exclusions, duplicate script guard, gallery layout and privacy page.');
+
+
+// Check every Pinterest-CDN image occurrence against the draft audit.
+// The CSV fields are quoted; the selected ID is an empty field if unresolved.
+const audit = fs.readFileSync(path.join(__dirname,'pinterest-image-audit.csv'),'utf8').trimEnd().split('\n').slice(1).map(line=>[...line.matchAll(/"((?:[^"]|"")*)"(?:,|$)/g)].map(m=>m[1].replace(/""/g,'"')));
+assert.equal(audit.length,2365);
+const cdnAudit = audit.filter(r=>r[3]);
+assert.equal(cdnAudit.length,792);
+assert.equal(new Set(cdnAudit.map(r=>r[3])).size,783);
+let selectedCount=0;
+for(const [slug,page,url,key,candidates,prior,selected,status,destVerified] of cdnAudit){
+  assert.equal(page,'books/'+slug+'/index.html');
+  assert.equal(destVerified,'no');
+  const result=setup(slug,[{src:url,alt:'Audit image'}]);
+  assert.equal(result.images[0].img.getAttribute('data-pin-id'),selected||null,slug+' '+key);
+  assert.equal(result.body.all('button').length,selected?1:0);
+  if(selected){
+    selectedCount++;
+    assert.equal(registry[slug][key],selected);
+    result.body.all('button')[0].events.click();
+    assert.deepEqual(result.repins,[selected]);
+    assert.equal(result.images[0].link.href,'https://play.google.com/store/books/details?id=BOOK');
+  }
+}
+assert.equal(selectedCount,mappingCount);
+console.log(`PASS: all ${cdnAudit.length} audited Pinterest image occurrences checked; ${selectedCount} draft IDs assigned and ${cdnAudit.length-selectedCount} unresolved left unassigned.`);

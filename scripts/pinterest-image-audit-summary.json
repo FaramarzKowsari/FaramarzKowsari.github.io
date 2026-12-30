@@ -1,0 +1,1071 @@
+{
+  "scope": "210 primary /books/<slug>/index.html files at base commit; excludes localized aliases and catalog root",
+  "base_sha": "40778f2a02263dbd4ccd1a7265ef7b23fd59b16c",
+  "image_occurrences": 2365,
+  "pinterest_cdn_occurrences": 792,
+  "distinct_cdn_keys": 783,
+  "other_image_occurrences": 1573,
+  "selected_preview_mappings": 177,
+  "book_pages_with_mappings": 19,
+  "destinations_live_verified": false,
+  "status_counts": {
+    "no_candidate_observed": 592,
+    "account_card_exact_image_destination_unverified": 145,
+    "multiple_book_pages": 18,
+    "prior_draft_exact_match": 32,
+    "conflicting_pin_ids": 4,
+    "ownership_unconfirmed": 1
+  },
+  "books": {
+    "dom-trading": {
+      "images": 6,
+      "pinterest_images": 5,
+      "selected": 0
+    },
+    "reverse-engineering-with-rea": {
+      "images": 11,
+      "pinterest_images": 10,
+      "selected": 7
+    },
+    "vwap-trading": {
+      "images": 18,
+      "pinterest_images": 17,
+      "selected": 0
+    },
+    "0dte-options": {
+      "images": 12,
+      "pinterest_images": 11,
+      "selected": 0
+    },
+    "cvd-trading": {
+      "images": 17,
+      "pinterest_images": 16,
+      "selected": 0
+    },
+    "let-karma-handle-it": {
+      "images": 11,
+      "pinterest_images": 10,
+      "selected": 10
+    },
+    "grok-bot-trading": {
+      "images": 14,
+      "pinterest_images": 13,
+      "selected": 0
+    },
+    "xauusd-scalping": {
+      "images": 26,
+      "pinterest_images": 25,
+      "selected": 19
+    },
+    "the-wyckoff-method": {
+      "images": 11,
+      "pinterest_images": 10,
+      "selected": 10
+    },
+    "choch-and-bos": {
+      "images": 30,
+      "pinterest_images": 29,
+      "selected": 0
+    },
+    "macd-trading-mastery": {
+      "images": 19,
+      "pinterest_images": 18,
+      "selected": 0
+    },
+    "ict-silver-bullet": {
+      "images": 30,
+      "pinterest_images": 29,
+      "selected": 9
+    },
+    "mastering-fibonacci-trading": {
+      "images": 11,
+      "pinterest_images": 10,
+      "selected": 10
+    },
+    "footprint-charts": {
+      "images": 26,
+      "pinterest_images": 25,
+      "selected": 4
+    },
+    "fair-value-gaps": {
+      "images": 59,
+      "pinterest_images": 58,
+      "selected": 10
+    },
+    "espana-ante-el-calor": {
+      "images": 6,
+      "pinterest_images": 5,
+      "selected": 5
+    },
+    "market-structure-trading": {
+      "images": 20,
+      "pinterest_images": 19,
+      "selected": 0
+    },
+    "options-trading-from-zero": {
+      "images": 12,
+      "pinterest_images": 11,
+      "selected": 11
+    },
+    "confluence-trading": {
+      "images": 18,
+      "pinterest_images": 17,
+      "selected": 16
+    },
+    "the-first-hour-dealing-range": {
+      "images": 10,
+      "pinterest_images": 9,
+      "selected": 0
+    },
+    "supply-and-demand-trading": {
+      "images": 27,
+      "pinterest_images": 26,
+      "selected": 0
+    },
+    "supply-and-demand-zones": {
+      "images": 29,
+      "pinterest_images": 28,
+      "selected": 0
+    },
+    "machine-learning-notes": {
+      "images": 6,
+      "pinterest_images": 5,
+      "selected": 5
+    },
+    "nasdaq-futures-scalping-mastery": {
+      "images": 6,
+      "pinterest_images": 5,
+      "selected": 0
+    },
+    "smart-money-concepts": {
+      "images": 12,
+      "pinterest_images": 11,
+      "selected": 6
+    },
+    "order-blocks-trading": {
+      "images": 18,
+      "pinterest_images": 10,
+      "selected": 0
+    },
+    "nifty-50-options-trading": {
+      "images": 12,
+      "pinterest_images": 11,
+      "selected": 0
+    },
+    "liquidity-sweep": {
+      "images": 52,
+      "pinterest_images": 46,
+      "selected": 0
+    },
+    "multi-timeframe-analysis": {
+      "images": 29,
+      "pinterest_images": 28,
+      "selected": 0
+    },
+    "sql-for-data-analysis": {
+      "images": 32,
+      "pinterest_images": 25,
+      "selected": 24
+    },
+    "divergence-trading-from-zero": {
+      "images": 21,
+      "pinterest_images": 20,
+      "selected": 10
+    },
+    "prop-firm-funded-account-trading": {
+      "images": 6,
+      "pinterest_images": 5,
+      "selected": 0
+    },
+    "gold-futures-beyond-price-action": {
+      "images": 6,
+      "pinterest_images": 5,
+      "selected": 0
+    },
+    "mastering-support-and-resistance": {
+      "images": 32,
+      "pinterest_images": 31,
+      "selected": 0
+    },
+    "gamma-exposure-trading": {
+      "images": 6,
+      "pinterest_images": 5,
+      "selected": 0
+    },
+    "breakout-and-retest-trading": {
+      "images": 31,
+      "pinterest_images": 30,
+      "selected": 0
+    },
+    "candlestick-patterns-from-zero": {
+      "images": 34,
+      "pinterest_images": 33,
+      "selected": 0
+    },
+    "ichimoku-cloud-trading-from-zero": {
+      "images": 11,
+      "pinterest_images": 10,
+      "selected": 0
+    },
+    "volume-profile-trading": {
+      "images": 57,
+      "pinterest_images": 50,
+      "selected": 0
+    },
+    "inverse-fair-value-gaps-ifvg": {
+      "images": 8,
+      "pinterest_images": 7,
+      "selected": 7
+    },
+    "ai-apis-in-practice": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-1-minute-and-5-minute-scalping-playbook": {
+      "images": 8,
+      "pinterest_images": 7,
+      "selected": 0
+    },
+    "ai-prompts-for-e-commerce-sellers": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "machine-learning-evaluation-and-validation-notes": {
+      "images": 6,
+      "pinterest_images": 5,
+      "selected": 5
+    },
+    "ai-prompts-for-social-media-marketing": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "ai-assisted-crypto-futures": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-complete-visual-atlas-of-dog-body-language": {
+      "images": 6,
+      "pinterest_images": 5,
+      "selected": 5
+    },
+    "ai-prompts-for-small-business-owners": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "ethics-in-the-age-of-artificial-intelligence": {
+      "images": 6,
+      "pinterest_images": 5,
+      "selected": 4
+    },
+    "the-mathematical-anatomy-of-moving-averages": {
+      "images": 33,
+      "pinterest_images": 32,
+      "selected": 0
+    },
+    "art-k-bir-sebep-istemedigin-gun": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "art-as-a-ladder-to-the-soul": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "antes-de-que-tu-mente-le-ponga-nombre": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "algorithmic-time-and-price-grids": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "alpha-generation-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "ai-trading-with-chatbots": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "antes-de-elegirlo": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "all-books": {
+      "images": 0,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "ak-ll-insanlar-neden-parayla-ilgili-kotu-kararlar-verir": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "ai-trading-agents-and-ai-trading-bots": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "balanced-price-range-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "b-rak-karma-isini-yaps-n": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "beyond-prompt-engineering": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "aynadaki-canavar": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "artificial-intelligence-and-machine-learning-for-cybersecurity": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "before-your-mind-names-it": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "b-rak-gitsin-ama-sen-kendinden-gitme": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "author": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "beyond-the-single-candle": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "bertahan-hidup-dari-gempa-bumi-di-indonesia": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "claude-code-mastery": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "claude-ai-side-hustle": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "claude-agent-skills-playbook": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "claude-code-for-non-coders": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "chatgpt-6-astra": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "build-and-publish-apps-with-claude-code": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "breaker-block-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "candle-sequence-intelligence": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "choisir-consciemment-l-homme-juste-pour-votre-vie": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "claude-ai-for-small-business": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "crypto-liquidation-heatmaps": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "de": {
+      "images": 177,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "context-engineering-with-claude": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "claude-mcp-mastery": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "cuando-el-dinero-no-alcanza": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "claude-fable-5-1-and-mythos-5-1": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "day-trading-from-zero": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "day-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "claude-cowork-mastery": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "covers": {
+      "images": 96,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "deja-de-explicarte": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "dogru-erkegi-secme-rehberi": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "do-the-thing": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "depremde-hayatta-kalma": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "decision-trees-in-machine-learning-and-data-science": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "el-dinero-sigue-al-dinero": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "earthquake-survival-in-california": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "delta-hedging-and-dealer-flow-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "die-ratenfalle": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "e-ticaret-sat-c-lar-icin-yapay-zeka-promptlar": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "ethik-im-zeitalter-der-kuenstlichen-intelligenz": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "free-ielts-sos-visual-companion": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "false-breakouts-fakeouts": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "futures-trading-from-zero": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "fr": {
+      "images": 177,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "es": {
+      "images": 177,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "engineering-turkey": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "engineering-creativity-with-ai": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "esaretsiz-zeka": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "every-thought-is-a-prayer": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "inducement-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "ielts-sos-do-not-enter-the-exam-without-this-book": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "instagram-ve-tiktok-icerik-ureticileri-icin-yapay-zeka-promptlar": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "ikinci-servet": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "hqc-hamming-quasi-cyclic-from-zero": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "investing-in-the-anatolian-future": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "hayat-kontrol-edemezsin": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "geld-folgt-geld": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "guia-de-supervivencia-ante-el-narcisismo": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "ict-kill-zones-trading-the-ict-kill-zones": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "kendini-ac-klamay-b-rak": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "kimi-k3-and-the-agentic-frontier": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "istanbul-2053": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "l-argent-suit-l-argent": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "kimi-k3-agent-swarm-playbook": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "jev-and-system-one-ai": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "kotu-gun-disiplini": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "la-segunda-riqueza": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "kucuk-isletme-sahipleri-icin-yapay-zeka-promptlar": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "istanbul-s-mirror": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "linear-regression-in-machine-learning-and-data-science": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "mavi-tikten-sonra": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "learning-turkish-with-songs": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "meta-mevcudiyet": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "let-them-leave-but-do-not-leave-yourself": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "level-2-market-data-explained": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "market-structure-shift-mss": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "machine-learning-interviews-visually-explained": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "mastering-renko-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "make-money-with-claude-ai": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "mikro-aldatma": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "meta-presence-ysdbeq": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "narsisizmle-bas-etme-rehberi": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "microinfidelidad": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "money-follows-money": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "multiple-timeframe-analysis": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "meta-presence": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "nonchalant-money": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "micro-cheating": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "micro-e-mini-futures-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "para-yetmediginde": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "rag-engineering": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "para-paran-n-pesinden-gider": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "opening-range-gap-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "privacy-policy": {
+      "images": 0,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "pt-br": {
+      "images": 177,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "relationship-leverage": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "options-flow-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "premium-and-discount-zones": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "por-que-las-personas-inteligentes-toman-malas-decisiones-financieras": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "taksit-tuzagi": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "stop-explaining-yourself": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "servet-kendini-ucuza-satmay-b-rakt-g-n-yerde-baslar": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "silver-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "sen-daha-az-icin-fazla-degerlisin": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-action-based-millionaire-mindset": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "ru": {
+      "images": 177,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "silmenin-gucu": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "sosyal-medya-pazarlamas-icin-yapay-zeka-promptlar": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "swing-trading-mastery": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-monster-in-the-mirror": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-cost-of-looking-rich": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-heikin-ashi-trading-strategy": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-day-you-stop-needing-a-reason": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-art-of-zen-in-the-age-of-ai": {
+      "images": 11,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-high-income-fde": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-discipline-of-bad-days": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-installment-trap": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-high-resolution-mind": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-hoca-murad-legacy": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-right-man-selection-guide": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "think-rich-think-independent": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-right-man-clarity-checklist": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "topics": {
+      "images": 181,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-published-works-of-faramarz-kowsari": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-second-wealth": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-narcissism-survival-guide": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "think-like-the-wealthy": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-power-of-deletion": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "the-turkish-way-of-business": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "volatility-trading-from-zero": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "turkish-a1-visual-grammar": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "trading-systems-that-survive-failure": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "volume-bubbles-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "unenslaved-intelligence": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "turkish-a2-visual-grammar": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "tr": {
+      "images": 177,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "vanna-charm-exposure-trading": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "turtle-soup-strategy": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "wealth-begins-where-you-stop-selling-yourself-cheap": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "yuksek-cozunurluklu-zihin": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "yapay-zeka-caginda-etik": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "weather-air-quality-and-extreme-heat-at-home": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "youtube-icerik-ureticileri-icin-yapay-zeka-promptlar": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "you-can-t-control-life-but-you-can-train-your-response": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "when-money-runs-short": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "why-smart-people-make-bad-money-decisions": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "you-are-too-valuable-for-less": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "you-are-not-a-hedge-fund": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    },
+    "zihnin-ona-ad-vermeden-once": {
+      "images": 1,
+      "pinterest_images": 0,
+      "selected": 0
+    }
+  }
+}
