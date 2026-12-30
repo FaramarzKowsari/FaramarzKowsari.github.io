@@ -108,3 +108,9 @@ input,select{font-size:16px;min-height:48px;color:#171717}
 }
 
 @media(max-width:700px){.book-top{grid-template-columns:1fr}.book-top img{max-width:280px}.google-books-preview{padding:24px 18px}.google-books-preview .preview-title{font-size:20px}.author-hero{grid-template-columns:1fr;text-align:center;padding:22px}.author-photo{width:180px;height:180px;margin:auto}.author-hero .actions{justify-content:center}.author-translate-box{grid-template-columns:1fr;text-align:center}.translate-mark{margin:auto}.author-translate-controls{justify-content:center}.profile-links{grid-template-columns:1fr}.topic-index-cta{grid-template-columns:1fr;text-align:center}.topic-index-icon{margin:auto}.topic-index-cta .actions{justify-content:center}.topic-books-grid{grid-template-columns:1fr}.topic-group-header{align-items:start;flex-direction:column}.topic-book-card{grid-template-columns:78px 1fr}.topic-book-cover{width:78px}}
+
+/* The explicit Pinterest repin action is separate from every purchase link. */
+.books-pinterest-gallery-cell{min-width:0;display:flex;flex-direction:column;align-items:stretch}
+.books-pinterest-save-button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:44px;max-width:100%;margin:8px 0;padding:8px 12px;border:1px solid #ad1428;border-radius:8px;background:#b91b30;color:#fff;font:inherit;font-size:.85rem;font-weight:700;line-height:1.25;text-align:center;cursor:pointer;white-space:normal}
+.books-pinterest-save-button:hover{background:#991429}
+.books-pinterest-save-button:focus-visible{outline:3px solid #0b57d0;outline-offset:3px}
