@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T02:14:28.380100+00:00",
-  "count": 71,
+  "generated_at": "2026-12-30T12:14:36.701913+00:00",
+  "count": 72,
   "categories": {
     "Start Here & Core Technical Analysis": 10,
     "Smart Money, Liquidity & Market Structure": 17,
     "Order Flow, Volume & Market Microstructure": 8,
     "Futures & Index Trading": 4,
-    "Options & Volatility": 9,
+    "Options & Volatility": 10,
     "Scalping & Day Trading": 6,
     "Swing, Trend & Indicator Trading": 8,
     "Gold, Silver, Forex & Crypto": 3,
@@ -1134,6 +1134,33 @@
         "Negative Gamma regime"
       ],
       "search_blob": "Gamma Exposure Trading GEX, Dealer Positioning, Gamma Flip, Call Walls, Put Walls, 0DTE Options, and Intraday Market Structure Trading Gamma Exposure Trading explains the options-market layer that can influence intraday behavior in indexes, ETFs and futures without presenting GEX as a crystal ball. It starts with the minimum options knowledge needed to understand Delta, Gamma and position-scaled Gamma Exposure, then separates observed option-chain data from inferred dealer positioning. Open interest, static versus intraday estimates, vendor methodology and sign conventions are treated as model inputs with limitations rather than direct observations of every dealer book. The central discipline is conditional: build a map, wait for price to reach a relevant area, then let live market behavior confirm or reject the hypothesis. Gamma Exposure (GEX) Delta and Gamma Dealer positioning models Observed data versus inferred positioning Open interest limitations Static versus intraday GEX Vendor methodology and sign conventions Dealer hedging Positive Gamma regime Negative Gamma regime Gamma Flip / Zero Gamma GEX profile Call Walls Put Walls High-Gamma nodes",
+      "category": "Options & Volatility"
+    },
+    {
+      "title": "Institutional Gold Markets From Zero",
+      "subtitle": "",
+      "genre": "['Trading', 'Finance', 'Precious Metals']",
+      "language": "en",
+      "google_id": "HGBIEgAAQBAJ",
+      "google_url": "https://play.google.com/store/books/details?id=HGBIEgAAQBAJ",
+      "preview_url": "https://play.google.com/books/reader?id=HGBIEgAAQBAJ&hl=en",
+      "cover": "https://books.google.com/books/content?id=HGBIEgAAQBAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "medium_url": "",
+      "source_page": "https://faramarzkowsari.github.io/books/institutional-gold-markets-from-zero/",
+      "description": "A gold chart tells you what was quoted or traded. It cannot tell you who owns the underlying metal, how it was financed, what can be delivered, or which institution is carrying the risk. Institutional Gold Markets From Zero opens that hidden layer and connects physical bullion, XAUUSD, futures, options, OTC contracts, ETFs and central bank holdings in one coherent learning path. Across 270 pages and 50 chapters, Faramarz Kowsari proceeds from ownership and custody to bullion banking, London OTC markets, mining and refining, forward pricing, gold leasing, swaps, COMEX derivatives and institutional arbitrage.",
+      "tags": [
+        "Institutional gold markets",
+        "Bullion banking",
+        "Physical bullion",
+        "London OTC gold market",
+        "Gold price discovery",
+        "Allocated and unallocated gold",
+        "Gold financing",
+        "Gold leasing and swaps",
+        "Forward pricing and cost of carry",
+        "COMEX gold futures"
+      ],
+      "search_blob": "Institutional Gold Markets From Zero  ['Trading', 'Finance', 'Precious Metals'] A gold chart tells you what was quoted or traded. It cannot tell you who owns the underlying metal, how it was financed, what can be delivered, or which institution is carrying the risk. Institutional Gold Markets From Zero opens that hidden layer and connects physical bullion, XAUUSD, futures, options, OTC contracts, ETFs and central bank holdings in one coherent learning path. Across 270 pages and 50 chapters, Faramarz Kowsari proceeds from ownership and custody to bullion banking, London OTC markets, mining and refining, forward pricing, gold leasing, swaps, COMEX derivatives and institutional arbitrage. Institutional gold markets Bullion banking Physical bullion London OTC gold market Gold price discovery Allocated and unallocated gold Gold financing Gold leasing and swaps Forward pricing and cost of carry COMEX gold futures Gold options and volatility Gold market basis Exchange for Physical (EFP) Cross-location arbitrage Hedging and basis risk Central bank reserves Gold ETFs Real yields and US dollar COT positioning Quantitative gold market research Python and AI for gold research Liquidity and market microstructure",
       "category": "Options & Volatility"
     },
     {
