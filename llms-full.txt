@@ -21,7 +21,25 @@
 - Instagram: https://www.instagram.com/faramarzkowsari/
 - Zenodo project DOI: https://doi.org/10.5281/zenodo.23046366
 
-## Books (199)
+## Books (200)
+
+## MULTI-INDICATOR TRADING
+
+- Canonical page: https://faramarzkowsari.github.io/books/multi-indicator-trading/
+- Language: English
+- Category: Trading
+- Subtitle: 50 Powerful Rule-Based Trading Systems Combining Technical Indicators, Price Action, and Market Structure
+- Google Books: https://play.google.com/store/books/details?id=1NBIEgAAQBAJ
+- Preview: https://play.google.com/books/reader?id=1NBIEgAAQBAJ&hl=en
+- 359 pages · 64 chapters · 50 educational system designs
+
+Adding an indicator is easy. Deciding whether it adds a distinct, testable piece of evidence is the harder problem. MULTI-INDICATOR TRADING develops a rule-based approach to combining trend, momentum, volatility, participation, price action and market structure. Instead of counting agreeing indicators as votes, it assigns each component a specific job within a defined decision process.
+
+Across 359 pages and 64 chapters, Faramarz Kowsari presents 50 research-ready system designs organized around trend following, momentum, mean reversion, breakouts and volatility, volume and order flow, intraday scalping, and Smart Money Concepts. Chapters 1–8 establish market regimes, indicator mathematics, data requirements, signal timing, redundancy, multi-timeframe execution and risk; Chapters 9–58 examine the individual systems.
+
+Each system is treated as a hypothesis rather than proof of profitability. Signal specifications, illustrative examples, execution and failure conditions, visual teaching pages and implementation benches connect trade ideas to observable rules. The final six chapters cover data contracts, cost-aware backtesting, indicator ablation, multiple testing, cross-market evaluation and monitoring; four appendices consolidate calculation conventions, system selection, a research workbook and references. The emphasis is on whether a decision can be defined, tested, rejected and revised.
+
+Topics: Indicator combination engineering; Market regimes; EMA and moving averages; RSI and MACD; ADX and Bollinger BandWidth; Ichimoku and Supertrend; VWAP and anchored VWAP; Bollinger Bands and Keltner Channels; Donchian Channels; OBV and CVD; Volume Profile and order flow; Multi-timeframe execution; Price action and market structure; Liquidity sweeps and fair value gaps; CHoCH, BOS and SMT divergence; Risk and invalidation; Backtesting with costs; Indicator ablation; Robust optimization and multiple testing; Cross-market evaluation.
 
 ## Institutional Gold Markets From Zero
 
