@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://faramarzkowsari.github.io/books/all-books/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://faramarzkowsari.github.io/books/alpha-generation-trading/</loc>
@@ -521,6 +521,10 @@
     <lastmod>2026-11-21</lastmod>
   </url>
   <url>
+    <loc>https://faramarzkowsari.github.io/books/multi-indicator-trading/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://faramarzkowsari.github.io/books/multi-timeframe-analysis/</loc>
     <lastmod>2026-12-10</lastmod>
   </url>
@@ -754,7 +758,7 @@
   </url>
   <url>
     <loc>https://faramarzkowsari.github.io/books/topics/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://faramarzkowsari.github.io/books/tr/</loc>
@@ -847,9 +851,5 @@
   <url>
     <loc>https://faramarzkowsari.github.io/books/zihnin-ona-ad-vermeden-once/</loc>
     <lastmod>2026-11-21</lastmod>
-  </url>
-  <url>
-    <loc>https://faramarzkowsari.github.io/books/multi-indicator-trading/</loc>
-    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>
