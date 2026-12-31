@@ -63,6 +63,18 @@
 .gold-masterclass-next h3{color:#f0c979;margin-bottom:.4rem}
 @media(max-width:600px){.gold-masterclass{padding:1.3rem 0 2rem}.gold-masterclass-panel .gold-masterclass-actions{align-items:stretch}.gold-masterclass-panel .gold-masterclass-actions .primary,.gold-masterclass-panel .gold-masterclass-actions .dark-secondary{width:100%}.gold-masterclass-player iframe{aspect-ratio:4/3;min-height:250px}}
 
+
+/* Companion article: externally hosted, no local image or additional script. */
+.gold-course-article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(1rem,2.6vw,1.75rem);align-items:start;margin-top:1.45rem;padding-top:1.25rem;border-top:1px solid #49616a}
+.gold-course-article figure{margin:0;min-width:0}
+.gold-course-article figure a{display:block}
+.gold-course-article img{width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;display:block;border-radius:10px;border:1px solid #49616a;background:#10252e}
+.gold-course-article figcaption{font-size:.83rem;color:#cbd9db;line-height:1.45;margin-top:.55rem}
+.gold-course-article h3{color:#fff;font-size:clamp(1.22rem,2.2vw,1.7rem);margin-bottom:.55rem;line-height:1.2}
+.gold-course-article .gold-masterclass-meta{margin-bottom:.45rem}
+.gold-course-article .gold-masterclass-actions{margin-top:.8rem}
+@media(max-width:680px){.gold-course-article{grid-template-columns:minmax(0,1fr)}}
+
 </style>
 </head>
 <body>
@@ -87,6 +99,27 @@
     </div>
     <div id="gold-masterclass-player" class="gold-masterclass-player" hidden></div>
     <p id="gold-masterclass-status" class="gold-masterclass-note" role="status">The interactive player loads only when you choose to open it. The direct presentation link also works without JavaScript.</p>
+
+    <!-- free-course-medium-article:start -->
+    <article id="free-course-medium-article" class="gold-course-article" aria-labelledby="free-course-medium-title">
+      <figure>
+        <a href="https://medium.com/@faramarz.kowsari/the-hidden-world-of-gold-trading-50-free-visual-lessons-every-xauusd-trader-should-explore-5bf36403c90f" target="_blank" rel="noopener noreferrer" aria-label="Read Faramarz Kowsari's article about the free 50-lesson gold trading masterclass on Medium">
+          <img src="https://miro.medium.com/v2/resize:fit:1100/format:webp/1*NkUvRzIGhT7_m-S6w1idmA.png" alt="Institutional Gold Markets From Zero by Faramarz Kowsari: gold and navy banner featuring the original book cover, bullion vault and 50 free visual gold trading lessons, with a downloadable 53-page PDF on XAUUSD and institutional gold markets." width="1100" height="619" loading="lazy" decoding="async" fetchpriority="low">
+        </a>
+        <figcaption>50 free visual lessons, 53 pages and a downloadable learning companion to Institutional Gold Markets From Zero.</figcaption>
+      </figure>
+      <div>
+        <p class="gold-masterclass-meta">Companion article by Faramarz Kowsari</p>
+        <h3 id="free-course-medium-title">The Hidden World of Gold Trading: 50 Free Visual Lessons Every XAUUSD Trader Should Explore</h3>
+        <p>A gold chart shows price movements, not the entire financial system behind them. This companion essay introduces the free course and explains why bullion banking, physical ownership, London OTC markets, COMEX futures, financing and arbitrage matter when interpreting the global gold market.</p>
+        <p>Read the article to discover the learning path, then work through the illustrated lessons at your own pace. The full ebook takes these concepts further with detailed explanations, numerical examples and institutional case studies.</p>
+        <div class="gold-masterclass-actions">
+          <a class="primary" href="https://medium.com/@faramarz.kowsari/the-hidden-world-of-gold-trading-50-free-visual-lessons-every-xauusd-trader-should-explore-5bf36403c90f" target="_blank" rel="noopener noreferrer">Read the article on Medium</a>
+          <a class="gold-masterclass-link" href="https://www.slideshare.net/slideshow/comprehensive-guide-to-institutional-gold-markets-and-investment-strategies/289728221" target="_blank" rel="noopener noreferrer">View the free PDF on SlideShare ↗</a>
+        </div>
+      </div>
+    </article>
+    <!-- free-course-medium-article:end -->
     <div class="gold-masterclass-next">
       <h3>Go deeper with the complete book</h3>
       <p>The free course is a starting point. Explore the complete 270-page ebook, with 50 chapters across 10 parts, for detailed explanations of the transactions, institutions, financing relationships and risk transfers behind gold markets.</p>
