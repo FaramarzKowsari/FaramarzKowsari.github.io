@@ -44,6 +44,25 @@
 @media(max-width:850px){.gold-reading-feature .gold-reading-content,.gold-reading-pair{grid-template-columns:1fr}.gold-reading-figure{max-width:450px}}
 @media(max-width:500px){.gold-reading-card{padding:1rem;margin-bottom:1rem}.gold-reading-pair{gap:0}.gold-reading-heading{margin-bottom:1rem}.gold-reading-application{padding:.8rem .9rem}}
 
+
+/* Free slide deck: no third-party player requests before activation. */
+.gold-masterclass{padding:1.75rem 0 2.5rem}
+.gold-masterclass-panel{background:var(--deep);color:#fff;border:1px solid #294149;border-radius:var(--radius);padding:clamp(1.15rem,3vw,2rem)}
+.gold-masterclass-panel h2{color:#fff;max-width:850px;margin-bottom:.65rem}
+.gold-masterclass-panel p{max-width:790px;color:#e4eced}
+.gold-masterclass-panel .gold-masterclass-meta{font-weight:750;color:#f0c979;font-size:.9rem;margin-bottom:.75rem}
+.gold-masterclass-panel .gold-masterclass-actions{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-top:1.1rem}
+.gold-masterclass-panel .gold-masterclass-actions button{cursor:pointer}
+.gold-masterclass-panel .gold-masterclass-actions button[hidden]{display:none}
+.gold-masterclass-panel .gold-masterclass-link{font-weight:700;color:#f3d896}
+.gold-masterclass-player{margin-top:1.25rem;width:100%;max-width:980px}
+.gold-masterclass-player:not([hidden]){display:block}
+.gold-masterclass-player iframe{width:100%;aspect-ratio:16/10;min-height:290px;display:block;border:1px solid #b6c2c5;border-radius:10px;background:#fff}
+.gold-masterclass-panel .gold-masterclass-note{font-size:.85rem;color:#cbd9db;margin-top:.8rem}
+.gold-masterclass-next{margin-top:1.25rem;padding-top:1.1rem;border-top:1px solid #49616a}
+.gold-masterclass-next h3{color:#f0c979;margin-bottom:.4rem}
+@media(max-width:600px){.gold-masterclass{padding:1.3rem 0 2rem}.gold-masterclass-panel .gold-masterclass-actions{align-items:stretch}.gold-masterclass-panel .gold-masterclass-actions .primary,.gold-masterclass-panel .gold-masterclass-actions .dark-secondary{width:100%}.gold-masterclass-player iframe{aspect-ratio:4/3;min-height:250px}}
+
 </style>
 </head>
 <body>
@@ -55,7 +74,55 @@
 <a class="book-cover-link official-cover" href="https://play.google.com/store/books/details?id=HGBIEgAAQBAJ" target="_blank" rel="noopener noreferrer" aria-label="View or buy Institutional Gold Markets From Zero on Google Play Books"><img src="https://books.google.com/books/content?id=HGBIEgAAQBAJ&amp;printsec=frontcover&amp;img=1&amp;zoom=2&amp;source=gbs_api" alt="Official cover of Institutional Gold Markets From Zero by Faramarz Kowsari" width="320" height="480" fetchpriority="high" decoding="async"></a>
 </div></section>
 <div class="numbers" aria-label="Book details"><div><strong>270</strong><span>Pages</span></div><div><strong>50</strong><span>Chapters</span></div><div><strong>10</strong><span>Parts</span></div><div><strong>20</strong><span>Opening visual lessons in the ebook</span></div></div>
-<nav class="jump" aria-label="On this page"><a href="#visual-learning">Visual learning guides</a><a href="#inside">Inside the market</a><a href="#curriculum">50 chapters</a><a href="#example">Worked example</a><a href="#learning">Learning outcomes</a><a href="#who">Who should read</a><a href="#faq">FAQ</a></nav>
+<nav class="jump" aria-label="On this page"><a href="#free-masterclass">Free visual masterclass</a><a href="#visual-learning">Visual learning guides</a><a href="#inside">Inside the market</a><a href="#curriculum">50 chapters</a><a href="#example">Worked example</a><a href="#learning">Learning outcomes</a><a href="#who">Who should read</a><a href="#faq">FAQ</a></nav>
+<!-- free-masterclass:start -->
+<section id="free-masterclass" class="gold-masterclass" aria-labelledby="free-masterclass-title">
+  <div class="gold-masterclass-panel">
+    <p class="gold-masterclass-meta">Free course · 50 visual lessons · 53 slides</p>
+    <h2 id="free-masterclass-title">Free Gold Trading Visual Masterclass</h2>
+    <p>What really happens behind an XAUUSD chart? Learn how institutional gold markets connect bullion banking, physical metal, London OTC markets, COMEX futures, gold financing, arbitrage, liquidity and global price discovery. Faramarz Kowsari's illustrated course turns these concepts into practical visual lessons, from ownership and settlement to derivatives, hedging and economic risk.</p>
+    <div class="gold-masterclass-actions">
+      <button id="gold-masterclass-load" type="button" class="primary" aria-controls="gold-masterclass-player" aria-expanded="false" hidden>Start free masterclass</button>
+      <a class="gold-masterclass-link" href="https://www.slideshare.net/slideshow/comprehensive-guide-to-institutional-gold-markets-and-investment-strategies/289728221" target="_blank" rel="noopener noreferrer">Open presentation on SlideShare ↗</a>
+    </div>
+    <div id="gold-masterclass-player" class="gold-masterclass-player" hidden></div>
+    <p id="gold-masterclass-status" class="gold-masterclass-note" role="status">The interactive player loads only when you choose to open it. The direct presentation link also works without JavaScript.</p>
+    <div class="gold-masterclass-next">
+      <h3>Go deeper with the complete book</h3>
+      <p>The free course is a starting point. Explore the complete 270-page ebook, with 50 chapters across 10 parts, for detailed explanations of the transactions, institutions, financing relationships and risk transfers behind gold markets.</p>
+      <div class="gold-masterclass-actions">
+        <a class="primary" href="https://play.google.com/store/books/details?id=HGBIEgAAQBAJ" target="_blank" rel="noopener noreferrer">Buy the complete book</a>
+        <a class="gold-masterclass-link" href="https://play.google.com/books/reader?id=HGBIEgAAQBAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Read the free book sample ↗</a>
+      </div>
+      <p class="gold-masterclass-note">Educational material, not trading signals or promises of investment returns.</p>
+    </div>
+  </div>
+</section>
+<script>
+(function(){
+  const button=document.getElementById('gold-masterclass-load');
+  const player=document.getElementById('gold-masterclass-player');
+  const status=document.getElementById('gold-masterclass-status');
+  if(!button||!player||!status)return;
+  button.hidden=false;
+  button.addEventListener('click',function(){
+    if(player.querySelector('iframe')){player.scrollIntoView({block:'nearest'});return;}
+    const frame=document.createElement('iframe');
+    frame.title='Institutional Gold Markets From Zero by Faramarz Kowsari — 53-slide free visual masterclass';
+    frame.src='https://www.slideshare.net/slideshow/embed_code/key/EjsYDYBXK3GJqQ';
+    frame.loading='lazy';
+    frame.referrerPolicy='strict-origin-when-cross-origin';
+    frame.setAttribute('allowfullscreen','');
+    player.hidden=false;
+    player.appendChild(frame);
+    button.setAttribute('aria-expanded','true');
+    button.textContent='Go to presentation';
+    status.textContent='Use the player controls to browse the 53 slides. If the player is unavailable, open the direct SlideShare link above.';
+    player.scrollIntoView({block:'nearest'});
+  });
+})();
+</script>
+<!-- free-masterclass:end -->
 <!-- external-social-visuals:start -->
 <section class="section gold-reading" id="visual-learning" aria-labelledby="visual-learning-title">
 <h2 id="visual-learning-title">The gold market in pictures</h2>
