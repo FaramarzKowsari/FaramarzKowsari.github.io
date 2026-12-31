@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T17:01:45.551015+00:00",
-  "count": 72,
+  "generated_at": "2026-12-31T13:50:44.623803+00:00",
+  "count": 73,
   "categories": {
     "Start Here & Core Technical Analysis": 10,
     "Smart Money, Liquidity & Market Structure": 17,
     "Order Flow, Volume & Market Microstructure": 8,
     "Futures & Index Trading": 4,
-    "Options & Volatility": 10,
+    "Options & Volatility": 11,
     "Scalping & Day Trading": 6,
     "Swing, Trend & Indicator Trading": 8,
     "Gold, Silver, Forex & Crypto": 3,
@@ -1161,6 +1161,33 @@
         "COMEX gold futures"
       ],
       "search_blob": "Institutional Gold Markets From Zero  ['Trading', 'Finance', 'Precious Metals'] A gold chart tells you what was quoted or traded. It cannot tell you who owns the underlying metal, how it was financed, what can be delivered, or which institution is carrying the risk. Institutional Gold Markets From Zero opens that hidden layer and connects physical bullion, XAUUSD, futures, options, OTC contracts, ETFs and central bank holdings in one coherent learning path. Across 270 pages and 50 chapters, Faramarz Kowsari proceeds from ownership and custody to bullion banking, London OTC markets, mining and refining, forward pricing, gold leasing, swaps, COMEX derivatives and institutional arbitrage. Institutional gold markets Bullion banking Physical bullion London OTC gold market Gold price discovery Allocated and unallocated gold Gold financing Gold leasing and swaps Forward pricing and cost of carry COMEX gold futures Gold options and volatility Gold market basis Exchange for Physical (EFP) Cross-location arbitrage Hedging and basis risk Central bank reserves Gold ETFs Real yields and US dollar COT positioning Quantitative gold market research Python and AI for gold research Liquidity and market microstructure",
+      "category": "Options & Volatility"
+    },
+    {
+      "title": "MULTI-INDICATOR TRADING: 50 Powerful Rule-Based Trading Systems Combining Technical Indicators, Price Action, and Market Structure",
+      "subtitle": "MULTI-INDICATOR TRADING",
+      "genre": "['Trading', 'Technical Analysis', 'Systematic Trading']",
+      "language": "en",
+      "google_id": "1NBIEgAAQBAJ",
+      "google_url": "https://play.google.com/store/books/details?id=1NBIEgAAQBAJ",
+      "preview_url": "https://play.google.com/books/reader?id=1NBIEgAAQBAJ&hl=en",
+      "cover": "https://books.google.com/books/content?id=1NBIEgAAQBAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "medium_url": "",
+      "source_page": "https://faramarzkowsari.github.io/books/multi-indicator-trading/",
+      "description": "Adding an indicator is easy. Deciding whether it adds a distinct, testable piece of evidence is the harder problem. MULTI-INDICATOR TRADING develops a rule-based approach to combining trend, momentum, volatility, participation, price action and market structure. Instead of counting agreeing indicators as votes, it assigns each component a specific job within a defined decision process. Across 359 pages and 64 chapters, Faramarz Kowsari presents 50 research-ready system designs organized around trend following, momentum, mean reversion, breakouts and volatility, volume and order flow, intraday scalping, and Smart Money Concepts.",
+      "tags": [
+        "Indicator combination engineering",
+        "Market regimes",
+        "EMA and moving averages",
+        "RSI and MACD",
+        "ADX and Bollinger BandWidth",
+        "Ichimoku and Supertrend",
+        "VWAP and anchored VWAP",
+        "Bollinger Bands and Keltner Channels",
+        "Donchian Channels",
+        "OBV and CVD"
+      ],
+      "search_blob": "MULTI-INDICATOR TRADING: 50 Powerful Rule-Based Trading Systems Combining Technical Indicators, Price Action, and Market Structure MULTI-INDICATOR TRADING ['Trading', 'Technical Analysis', 'Systematic Trading'] Adding an indicator is easy. Deciding whether it adds a distinct, testable piece of evidence is the harder problem. MULTI-INDICATOR TRADING develops a rule-based approach to combining trend, momentum, volatility, participation, price action and market structure. Instead of counting agreeing indicators as votes, it assigns each component a specific job within a defined decision process. Across 359 pages and 64 chapters, Faramarz Kowsari presents 50 research-ready system designs organized around trend following, momentum, mean reversion, breakouts and volatility, volume and order flow, intraday scalping, and Smart Money Concepts. Indicator combination engineering Market regimes EMA and moving averages RSI and MACD ADX and Bollinger BandWidth Ichimoku and Supertrend VWAP and anchored VWAP Bollinger Bands and Keltner Channels Donchian Channels OBV and CVD Volume Profile and order flow Multi-timeframe execution Price action and market structure Liquidity sweeps and fair value gaps CHoCH, BOS and SMT divergence Risk and invalidation Backtesting with costs Indicator ablation Robust optimization and multiple testing Cross-market evaluation multi indicator trading book rule based trading systems indicator confluence trading technical indicators and market structure multi indicator strategy backtesting quantitative validation of trading systems",
       "category": "Options & Volatility"
     },
     {
