@@ -21,7 +21,25 @@
 - Instagram: https://www.instagram.com/faramarzkowsari/
 - Zenodo project DOI: https://doi.org/10.5281/zenodo.23046366
 
-## Books (200)
+## Books (201)
+
+## ALGO TRADING FROM ZERO
+
+- Canonical page: https://faramarzkowsari.github.io/books/algo-trading-from-zero/
+- Language: English
+- Category: Trading
+- Subtitle: Build, Backtest, and Automate Rule-Based Trading Strategies with Python
+- Google Books: https://play.google.com/store/books/details?id=uhxKEgAAQBAJ
+- Check preview: https://play.google.com/books/reader?id=uhxKEgAAQBAJ&hl=en
+- 389 pages · 44 chapters · five educational prototypes · three capstone projects · nine appendices
+
+A strategy is not a trading algorithm until its rules, data, execution and accounting can be inspected. ALGO TRADING FROM ZERO builds a practical research laboratory for beginning and intermediate systematic traders. It starts with a testable market hypothesis and follows it through Python implementation, historical simulation, statistical evaluation, risk control and supervised automation.
+
+The 389-page ebook contains 44 chapters across nine parts, five strategy prototypes and three capstone projects. Readers work with Python, NumPy, Pandas, Matplotlib and pytest; learn to manage time series, sessions, instrument adjustments and causal indicators; and compare vectorized and event-driven backtesting under explicit fill and cost assumptions.
+
+The reference laboratory uses a fictional asset (LAB) and generated data, with an offline order adapter, rather than a live account. Exercises investigate look-ahead bias, overfitting, walk-forward validation, multiple testing, Monte Carlo and bootstrap methods, portfolio exposure, position sizing, drawdown controls, paper trading and operational failure. Nine appendices supply setup guidance, complete laboratory and test code, formulas, data-leakage and broker-security checklists, research templates, a glossary and references. The aim is reproducible evidence, not a promise of profit.
+
+Key topics: Algorithmic trading with Python; Rule-based strategy design; Python, NumPy and Pandas; Financial data validation; Causal indicators and look-ahead bias; Trend following; Breakout and momentum trading; Mean reversion; Volatility-adaptive strategies; Regime filtering; Vectorized and event-driven backtesting; Trading costs and slippage; Portfolio accounting and unit tests; Out-of-sample and walk-forward analysis; Overfitting and multiple testing; Monte Carlo and bootstrap analysis; Portfolio risk and position sizing; Broker APIs and paper trading; Monitoring and emergency controls; Reproducible research.
 
 ## MULTI-INDICATOR TRADING
 

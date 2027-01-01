@@ -23,7 +23,9 @@
 - Use catalog.json for structured discovery and the all-books text index for a crawlable human-readable overview.
 - The repository/site DOI identifies the evolving website and books-library project; it is not a DOI for every individual book.
 
-## Books (200)
+## Books (201)
+
+- [ALGO TRADING FROM ZERO](https://faramarzkowsari.github.io/books/algo-trading-from-zero/) — English; Trading. Learn algorithmic trading with Python: five strategy prototypes, cost-aware backtesting, robust validation, portfolio risk and supervised automation in 44 chapters. Primary search concept: Algorithmic Trading with Python. Related search concepts: algorithmic trading with Python book; algo trading for beginners; Python trading strategy backtesting; rule-based trading algorithms; systematic trading research; walk-forward analysis trading; automated trading risk management; Python NumPy Pandas trading.
 
 - [MULTI-INDICATOR TRADING](https://faramarzkowsari.github.io/books/multi-indicator-trading/) — English; Trading. Explore 50 rule-based trading system designs in 64 chapters: indicator confluence, price action, market structure, risk, backtesting and validation. Primary search concept: Multi-Indicator Trading. Related search concepts: multi indicator trading book; rule based trading systems; indicator confluence trading; technical indicators and market structure; multi indicator strategy backtesting; quantitative validation of trading systems.
 
