@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T15:12:44.992057+00:00",
-  "count": 73,
+  "generated_at": "2027-01-01T00:58:13.638954+00:00",
+  "count": 74,
   "categories": {
     "Start Here & Core Technical Analysis": 10,
     "Smart Money, Liquidity & Market Structure": 17,
@@ -10,7 +10,7 @@
     "Scalping & Day Trading": 6,
     "Swing, Trend & Indicator Trading": 8,
     "Gold, Silver, Forex & Crypto": 3,
-    "AI, Algorithmic & Systematic Trading": 4,
+    "AI, Algorithmic & Systematic Trading": 5,
     "Trading Risk, Execution & Professional Practice": 2
   },
   "books": [
@@ -1841,6 +1841,33 @@
         "trading and financial markets book"
       ],
       "search_blob": "AI-Assisted Crypto Futures The Smart Three-Screenshot Method for Multi-Timeframe Futures Trading Trading AI-Assisted Crypto Futures builds a disciplined workflow around three clean screenshots: 1H for direction, 15M for the working zone and 5M for timing. Screenshots are treated as evidence rather than decoration, so each one must show the timeframe, recent swing points, active price area and enough history for the AI assistant to evaluate whether price is extended, balanced or structurally unclear. The prompt must ask for visible evidence, invalidation, risk and a reason to stand aside. Crypto futures Three-screenshot method Multi-timeframe analysis Market structure Liquidity and FVGs Prompt engineering Position sizing and leverage Execution and no-trade rules AI-Assisted Crypto Futures book trading and financial markets book",
+      "category": "AI, Algorithmic & Systematic Trading"
+    },
+    {
+      "title": "ALGO TRADING FROM ZERO: Build, Backtest, and Automate Rule-Based Trading Strategies with Python",
+      "subtitle": "ALGO TRADING FROM ZERO",
+      "genre": "['Trading', 'Algorithmic Trading', 'Python Programming']",
+      "language": "en",
+      "google_id": "uhxKEgAAQBAJ",
+      "google_url": "https://play.google.com/store/books/details?id=uhxKEgAAQBAJ",
+      "preview_url": "https://play.google.com/books/reader?id=uhxKEgAAQBAJ&hl=en",
+      "cover": "https://books.google.com/books/content?id=uhxKEgAAQBAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api",
+      "medium_url": "",
+      "source_page": "https://faramarzkowsari.github.io/books/algo-trading-from-zero/",
+      "description": "A strategy is not a trading algorithm until its rules, data, execution and accounting can be inspected. ALGO TRADING FROM ZERO builds a practical research laboratory for beginning and intermediate systematic traders. It starts with a testable market hypothesis and follows it through Python implementation, historical simulation, statistical evaluation, risk control and supervised automation. The 389-page ebook contains 44 chapters across nine parts, five strategy prototypes and three capstone projects.",
+      "tags": [
+        "Algorithmic trading with Python",
+        "Rule-based strategy design",
+        "Python, NumPy and Pandas",
+        "Financial data validation",
+        "Causal indicators and look-ahead bias",
+        "Trend following",
+        "Breakout and momentum trading",
+        "Mean reversion",
+        "Volatility-adaptive strategies",
+        "Regime filtering"
+      ],
+      "search_blob": "ALGO TRADING FROM ZERO: Build, Backtest, and Automate Rule-Based Trading Strategies with Python ALGO TRADING FROM ZERO ['Trading', 'Algorithmic Trading', 'Python Programming'] A strategy is not a trading algorithm until its rules, data, execution and accounting can be inspected. ALGO TRADING FROM ZERO builds a practical research laboratory for beginning and intermediate systematic traders. It starts with a testable market hypothesis and follows it through Python implementation, historical simulation, statistical evaluation, risk control and supervised automation. The 389-page ebook contains 44 chapters across nine parts, five strategy prototypes and three capstone projects. Algorithmic trading with Python Rule-based strategy design Python, NumPy and Pandas Financial data validation Causal indicators and look-ahead bias Trend following Breakout and momentum trading Mean reversion Volatility-adaptive strategies Regime filtering Vectorized and event-driven backtesting Trading costs and slippage Portfolio accounting and unit tests Out-of-sample and walk-forward analysis Overfitting and multiple testing Monte Carlo and bootstrap analysis Portfolio risk and position sizing Broker APIs and paper trading Monitoring and emergency controls Reproducible research algorithmic trading with Python book algo trading for beginners Python trading strategy backtesting rule-based trading algorithms systematic trading research walk-forward analysis trading automated trading risk management Python NumPy Pandas trading",
       "category": "AI, Algorithmic & Systematic Trading"
     },
     {
