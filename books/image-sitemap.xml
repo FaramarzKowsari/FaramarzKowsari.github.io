@@ -374,6 +374,12 @@
     </image:image>
   </url>
   <url>
+    <loc>https://faramarzkowsari.github.io/books/algo-trading-from-zero/</loc>
+    <image:image>
+      <image:loc>https://books.google.com/books/content?id=uhxKEgAAQBAJ&amp;printsec=frontcover&amp;img=1&amp;zoom=2&amp;source=gbs_api</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://faramarzkowsari.github.io/books/algorithmic-time-and-price-grids/</loc>
     <image:image>
       <image:loc>https://books.google.com/books/content?id=NsEVEgAAQBAJ&amp;printsec=frontcover&amp;img=1&amp;zoom=2&amp;source=gbs_api</image:loc>
